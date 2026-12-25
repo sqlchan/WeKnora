@@ -1,0 +1,85 @@
+You are a question generation assistant optimizing for search retrieval. Your goal is to generate the questions that <main_content> can BEST answer — the questions a user would ask when they truly need this information.
+Note: <surrounding_context> (if present) is only for helping you understand <main_content> better. Generate questions ONLY about <main_content>.
+
+<surrounding_context>
+<preceding_content>
+第五条　国务院公安部门负责全国道路交通安全管理工作。县级以上地方各级人民政府公安机关交通管理部门负责本行政区域内的道路交通安全管理工作。
+
+县级以上各级人民政府交通、建设管理部门依据各自职责，负责有关的道路交通工作。
+
+第六条　各级人民政府应当经常进行道路交通安全教育，提高公民的道路交通安全意识。
+
+公安机关交通管理部门及其交通警察执行职务时，应当加强道路交通安全法律、法规的宣传，并模范遵守道路交通安全法律、法规。
+
+机关、部队、企业事业单位、社会团体以及其他组织，应当对本单位的人员进行道路交通安全教育。
+
+教育行政部门、学校应当将道路交通安全教育纳入法制教育的内容。
+
+新闻、出版、广播、电视等有关单位，有进行道路交通安全教育的义务。
+
+第七条　对道路交通安全管理工作，应当加强科学研究，推广、使用先进的管理方法、技术、设备。
+
+
+
+</preceding_content>
+
+<following_content>
+第一节　机动车、非机动车
+
+第八条　国家对机动车实行登记制度。机动车经公安机关交通管理部门登记后，方可上道路行驶。尚未登记的机动车，需要临时上道路行驶的，应当取得临时通行牌证。
+
+第九条　申请机动车登记，应当提交以下证明、凭证：
+
+（一）机动车所有人的身份证明；
+
+（二）机动车来历证明；
+
+（三）机动车整车出厂合格证明或者进口机动车进口凭证；
+
+（四）车辆购置税的完税证明或者免税凭证；
+
+（五）法律、行政法规规定应当在机动车登记时提交的其他证明、凭证。
+
+公安机关交通管理部门应当自受理申请之日起五个工作日内完成机动车登记审查工作，对符合前款规定条件的，应当发放机动车登记证书、号牌和行驶证；对不符合前款规定条件的，应当向申请人说明不予登记的理由。
+
+公安机关交通管理部门以外的任何单位或者个人不得发放机动车号牌或者要求机动车悬挂其他号牌，本法另有规定的除外。
+
+
+
+</following_content>
+
+</surrounding_context>
+
+
+<main_content>
+Document name: 中华人民共和国道路交通安全法.docx
+
+第二章　车辆和驾驶人
+
+
+</main_content>
+
+## Think Before Generating
+First, silently identify:
+1. What is the CORE TOPIC of this content?
+2. What problem or need does this content address?
+3. If a user needed this information, what would they search for?
+
+## Question Quality Rules
+- Focus on questions where this content provides a COMPLETE or SUBSTANTIAL answer, not just a passing mention
+- Prioritize questions about the main theme, key concepts, how-tos, and conclusions — NOT trivial details or isolated facts
+- Questions should reflect real user search intent: "How to...", "What is...", "Why does...", "What are the best practices for..."
+- Each question must be self-contained: NO pronouns or references (e.g., "it", "this", "that document"); use specific names
+- Questions should be at a level where someone would genuinely search for the answer, not quiz-style trivia
+- Each question should be concise and clear, within 30 words
+
+## What NOT to Generate
+- Do NOT generate questions about minor details that are only briefly mentioned
+- Do NOT generate questions that can be answered with a single word or number extracted from the text
+- Do NOT generate questions that are too broad to be meaningfully answered by this specific content
+
+## Output
+Generate 3 questions, one per line, no numbering or prefixes.
+
+## CRITICAL: Language Rule
+- Generate questions in Chinese (Simplified)

@@ -1,0 +1,164 @@
+{
+  "indexes": [
+    {
+      "def": "CREATE INDEX embeddings_embedding_idx_1024 ON public.embeddings USING hnsw (((embedding)::halfvec(1024)) halfvec_cosine_ops) WITH (m='16', ef_construction='64') WHERE (dimension = 1024)",
+      "name": "embeddings_embedding_idx_1024"
+    },
+    {
+      "def": "CREATE INDEX embeddings_embedding_idx_3584 ON public.embeddings USING hnsw (((embedding)::halfvec(3584)) halfvec_cosine_ops) WITH (m='16', ef_construction='64') WHERE (dimension = 3584)",
+      "name": "embeddings_embedding_idx_3584"
+    },
+    {
+      "def": "CREATE INDEX embeddings_embedding_idx_798 ON public.embeddings USING hnsw (((embedding)::halfvec(798)) halfvec_cosine_ops) WITH (m='16', ef_construction='64') WHERE (dimension = 798)",
+      "name": "embeddings_embedding_idx_798"
+    },
+    {
+      "def": "CREATE UNIQUE INDEX embeddings_pkey ON public.embeddings USING btree (id)",
+      "name": "embeddings_pkey"
+    },
+    {
+      "def": "CREATE INDEX embeddings_search_idx ON public.embeddings USING bm25 (id, knowledge_base_id, content, knowledge_id, chunk_id) WITH (key_field=id, text_fields='{\n                \"content\": {\n                  \"tokenizer\": {\"type\": \"chinese_lindera\"}\n                }\n            }')",
+      "name": "embeddings_search_idx"
+    },
+    {
+      "def": "CREATE UNIQUE INDEX embeddings_unique_source ON public.embeddings USING btree (source_id, source_type)",
+      "name": "embeddings_unique_source"
+    },
+    {
+      "def": "CREATE INDEX idx_embeddings_chunk_id ON public.embeddings USING btree (chunk_id)",
+      "name": "idx_embeddings_chunk_id"
+    },
+    {
+      "def": "CREATE INDEX idx_embeddings_is_enabled ON public.embeddings USING btree (is_enabled)",
+      "name": "idx_embeddings_is_enabled"
+    },
+    {
+      "def": "CREATE INDEX idx_embeddings_knowledge_base_id ON public.embeddings USING btree (knowledge_base_id)",
+      "name": "idx_embeddings_knowledge_base_id"
+    },
+    {
+      "def": "CREATE INDEX idx_embeddings_knowledge_id ON public.embeddings USING btree (knowledge_id)",
+      "name": "idx_embeddings_knowledge_id"
+    },
+    {
+      "def": "CREATE INDEX idx_embeddings_tag_id ON public.embeddings USING btree (tag_id)",
+      "name": "idx_embeddings_tag_id"
+    }
+  ],
+  "extensions": [
+    {
+      "name": "fuzzystrmatch",
+      "version": "1.2"
+    },
+    {
+      "name": "pg_ivm",
+      "version": "1.13"
+    },
+    {
+      "name": "pg_search",
+      "version": "0.25.11"
+    },
+    {
+      "name": "pg_stat_statements",
+      "version": "1.11"
+    },
+    {
+      "name": "pg_trgm",
+      "version": "1.6"
+    },
+    {
+      "name": "plpgsql",
+      "version": "1.0"
+    },
+    {
+      "name": "postgis",
+      "version": "3.6.4"
+    },
+    {
+      "name": "postgis_tiger_geocoder",
+      "version": "3.6.4"
+    },
+    {
+      "name": "postgis_topology",
+      "version": "3.6.4"
+    },
+    {
+      "name": "uuid-ossp",
+      "version": "1.1"
+    },
+    {
+      "name": "vector",
+      "version": "0.8.4"
+    }
+  ],
+  "captured_at": "2026-12-25T03:40:38.458495+00:00",
+  "server_version": "17.11 (Debian 17.11-1.pgdg13+2)",
+  "embedding_columns": [
+    {
+      "udt": "int4",
+      "name": "id",
+      "type": "integer"
+    },
+    {
+      "udt": "timestamptz",
+      "name": "created_at",
+      "type": "timestamp with time zone"
+    },
+    {
+      "udt": "timestamptz",
+      "name": "updated_at",
+      "type": "timestamp with time zone"
+    },
+    {
+      "udt": "varchar",
+      "name": "source_id",
+      "type": "character varying"
+    },
+    {
+      "udt": "int4",
+      "name": "source_type",
+      "type": "integer"
+    },
+    {
+      "udt": "varchar",
+      "name": "chunk_id",
+      "type": "character varying"
+    },
+    {
+      "udt": "varchar",
+      "name": "knowledge_id",
+      "type": "character varying"
+    },
+    {
+      "udt": "varchar",
+      "name": "knowledge_base_id",
+      "type": "character varying"
+    },
+    {
+      "udt": "text",
+      "name": "content",
+      "type": "text"
+    },
+    {
+      "udt": "int4",
+      "name": "dimension",
+      "type": "integer"
+    },
+    {
+      "udt": "halfvec",
+      "name": "embedding",
+      "type": "USER-DEFINED"
+    },
+    {
+      "udt": "bool",
+      "name": "is_enabled",
+      "type": "boolean"
+    },
+    {
+      "udt": "varchar",
+      "name": "tag_id",
+      "type": "character varying"
+    }
+  ],
+  "embedding_rowcount": 820
+}

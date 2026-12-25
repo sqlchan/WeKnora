@@ -1,0 +1,2795 @@
+{
+  "documents": [
+    {
+      "title": "中华人民共和国道路交通安全法.docx",
+      "chunks": [
+        {
+          "chunk_index": 0,
+          "chunk_id": "a1e3972b-d0e2-4b39-a2c2-c5771f5a818c",
+          "content_chars": 374,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "中华人民共和国道路交通安全法经历了哪几次修正？",
+            "中华人民共和国道路交通安全法的目录结构包含哪些章节？",
+            "中华人民共和国道路交通安全法是什么时候通过并施行的？"
+          ]
+        },
+        {
+          "chunk_index": 1,
+          "chunk_id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+          "content_chars": 87,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "中华人民共和国道路交通安全法第五章交通事故处理主要规定了哪些内容？",
+            "中华人民共和国道路交通安全法第六章执法监督包括哪些监督机制？",
+            "中华人民共和国道路交通安全法第八章附则对哪些事项作出了规定？"
+          ]
+        },
+        {
+          "chunk_index": 2,
+          "chunk_id": "759ce6ee-e54d-4c93-a629-ed66d48c5051",
+          "content_chars": 360,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "中华人民共和国道路交通安全法的立法目的是什么？",
+            "中华人民共和国道路交通安全法规定哪些主体应当遵守该法？",
+            "道路交通安全管理工作应当遵循什么原则？"
+          ]
+        },
+        {
+          "chunk_index": 3,
+          "chunk_id": "1802b13e-78a4-48cd-8df1-35541786dc9c",
+          "content_chars": 369,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "国务院公安部门与县级以上地方各级人民政府公安机关交通管理部门在道路交通安全管理中的职责分工是什么？",
+            "县级以上各级人民政府交通、建设管理部门在道路交通工作中承担什么职责？",
+            "各级人民政府、公安机关交通管理部门、学校及新闻媒体等单位在道路交通安全教育方面分别有哪些义务？"
+          ]
+        },
+        {
+          "chunk_index": 4,
+          "chunk_id": "2a9c0103-3603-4e54-9678-6ca73daad4fb",
+          "content_chars": 12,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "中华人民共和国道路交通安全法第二章主要规定了哪些内容？",
+            "中华人民共和国道路交通安全法对车辆和驾驶人有哪些管理要求？",
+            "道路交通安全法第二章车辆和驾驶人规定的核心制度是什么？"
+          ]
+        },
+        {
+          "chunk_index": 5,
+          "chunk_id": "0d021c65-e6b2-4729-a225-01da8ccd8bf6",
+          "content_chars": 384,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "申请机动车登记需要提交哪些证明和凭证？",
+            "机动车登记审查需要多长时间，符合条件会发放哪些证件？",
+            "国家对机动车上道路行驶实行什么样的登记制度？"
+          ]
+        },
+        {
+          "chunk_index": 6,
+          "chunk_id": "f186a9c0-8de4-432b-b67a-f773bcfde2ee",
+          "content_chars": 384,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "驾驶机动车上道路行驶需要随车携带哪些证件和标志？",
+            "机动车号牌应当如何悬挂，法律对遮挡或污损号牌有何规定？",
+            "哪些单位和个人有权收缴或扣留机动车号牌？"
+          ]
+        },
+        {
+          "chunk_index": 7,
+          "chunk_id": "610c0e8e-5d9b-4d09-8349-69a17da41709",
+          "content_chars": 343,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "机动车号牌可以被任何单位或个人收缴、扣留吗？",
+            "机动车在哪些情形下应当办理相应的登记？",
+            "登记后上道路行驶的机动车定期安全技术检验需要满足哪些条件，检验机构能否附加其他条件？"
+          ]
+        },
+        {
+          "chunk_index": 8,
+          "chunk_id": "0c607e18-0449-48a7-9cc6-7f92fa0eebc4",
+          "content_chars": 382,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "机动车安全技术检验社会化后，任何单位能否要求机动车到指定场所检验或维修保养？",
+            "机动车强制报废制度对不同用途车辆规定了哪些报废标准，报废车辆应如何办理注销登记？",
+            "警车、消防车、救护车、工程救险车在使用标志图案、警报器和标志灯具方面有哪些规定？"
+          ]
+        },
+        {
+          "chunk_index": 9,
+          "chunk_id": "090f6950-6cbc-447c-84de-128a4c967d73",
+          "content_chars": 383,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "中国道路交通安全法禁止哪些机动车改装和标志使用行为？",
+            "警车、消防车、救护车、工程救险车应当如何按规定使用？",
+            "机动车第三者责任强制保险制度和道路交通事故社会救助基金是如何规定的？"
+          ]
+        },
+        {
+          "chunk_index": 10,
+          "chunk_id": "4802f7f7-90e1-45ef-8d15-62a1342a8d09",
+          "content_chars": 128,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "非机动车上道路行驶前需要办理什么登记手续？",
+            "哪些非机动车需要登记，由哪个部门规定种类？",
+            "非机动车的外形尺寸、制动器和夜间反光装置应符合什么安全技术标准？"
+          ]
+        },
+        {
+          "chunk_index": 11,
+          "chunk_id": "282a2e45-9967-4700-b9cf-b32fb908e905",
+          "content_chars": 353,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "驾驶机动车上路需要取得什么证件，申请机动车驾驶证的条件和流程是什么？",
+            "持有境外机动车驾驶证的人如何换领中国机动车驾驶证？",
+            "机动车驾驶培训由哪个部门监督管理，驾驶培训学校如何备案？"
+          ]
+        },
+        {
+          "chunk_index": 12,
+          "chunk_id": "0b6bf393-f558-4d82-bed6-a3027ea14c8f",
+          "content_chars": 382,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "驾驶培训学校应当如何对学员进行培训并确保培训质量？",
+            "哪些单位不得举办或者参与举办驾驶培训学校、驾驶培训班？",
+            "驾驶机动车上道路行驶前，驾驶人应当对机动车安全技术性能进行什么检查？"
+          ]
+        },
+        {
+          "chunk_index": 13,
+          "chunk_id": "1c402c09-4127-4094-90f6-2f6572514b76",
+          "content_chars": 247,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "公安机关交通管理部门对机动车驾驶证多久审验一次？",
+            "机动车驾驶人累积记分达到规定分值后会受到什么处理？",
+            "一年内无累积记分的机动车驾驶人能否延长驾驶证审验期？"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "第一章 物防和技防建设1.docx",
+      "chunks": [
+        {
+          "chunk_index": 0,
+          "chunk_id": "1053cd89-c04d-4a84-92da-cf36e72fb5c7",
+          "content_chars": 260,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "安全防范的定义是什么，包含哪些防范手段？",
+            "物理防范（物防）的定义和主要作用是什么？",
+            "技术防范（技防）的定义及其依托哪些技术手段？"
+          ]
+        },
+        {
+          "chunk_index": 1,
+          "chunk_id": "b49ddba7-9ccc-436b-90e4-08f9d2bef121",
+          "content_chars": 278,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "营业场所的定义包含哪些物理区域？",
+            "自助设备包括哪些类型的银行自助设备？",
+            "自助银行由哪些部分组成？"
+          ]
+        },
+        {
+          "chunk_index": 2,
+          "chunk_id": "f2e6feaa-fbe5-4c2f-85ca-ebc34e5d3327",
+          "content_chars": 236,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "联动互锁门（生死门）的定义和构成是什么？",
+            "一级报警和二级报警的区别是什么？",
+            "视频监控系统在银行物防和技防建设中是什么？"
+          ]
+        },
+        {
+          "chunk_index": 3,
+          "chunk_id": "51ea3a26-f401-458e-8e57-07c75997c60d",
+          "content_chars": 187,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "入侵和紧急报警系统是如何探测非法进入并处理报警信息的？",
+            "出入口控制系统采用哪些识别技术来控制出入口执行机构的启闭？",
+            "金融机构营业场所物防和技防建设中的入侵报警与出入口控制系统分别指什么？"
+          ]
+        },
+        {
+          "chunk_index": 4,
+          "chunk_id": "91c5be9a-6539-4124-884c-0e4bb7d54def",
+          "content_chars": 357,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "新建或改建金融机构营业场所申请安防设施建设方案审批需要提交哪些材料？",
+            "金融机构营业场所物防工程设计图应包含哪些具体内容？",
+            "金融机构营业场所安防申报的审批表名称和受理机关是什么？"
+          ]
+        },
+        {
+          "chunk_index": 5,
+          "chunk_id": "589eeea8-0ace-4f69-8c1c-68b77875ebaf",
+          "content_chars": 364,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "金融机构营业场所安全防范设施建设方案审批需要提交哪些申请材料？",
+            "技防工程设计任务书和设计图应包含哪些系统和图纸内容？",
+            "金融机构安防设施建设方案申报的具体流程是什么？"
+          ]
+        },
+        {
+          "chunk_index": 6,
+          "chunk_id": "b9ffc929-c53f-4a46-99ab-c69ec600bc3f",
+          "content_chars": 84,
+          "status": "not_attempted",
+          "reason": "chunk has only markdown image references after image stripping",
+          "questions": []
+        },
+        {
+          "chunk_index": 7,
+          "chunk_id": "7e3fd429-8ede-4e91-9874-7cd85acc8eec",
+          "content_chars": 334,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "现金业务区四周墙体厚度及钢筋网防护的具体要求是什么？",
+            "现金业务区与外界相邻墙体的钢筋混凝土结构厚度标准是多少？",
+            "非钢筋混凝土结构的现金业务区墙体应采取哪些加固措施？"
+          ]
+        },
+        {
+          "chunk_index": 8,
+          "chunk_id": "b7a41c75-72b7-476d-98d0-1d00387fb39b",
+          "content_chars": 378,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "现金业务区墙体采用钢板防护时，钢板厚度和抗拉屈服强度标准应满足什么要求？",
+            "现金业务区墙体采用钢筋网防护时，钢筋直径和网格尺寸应如何设置？",
+            "现金业务区墙体采用钢筋网抹灰防护时，抹灰厚度和水泥砂浆强度应达到什么标准？"
+          ]
+        },
+        {
+          "chunk_index": 9,
+          "chunk_id": "764021ad-a33b-4309-9458-723bc300f5a2",
+          "content_chars": 247,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "现金柜台采用钢筋混凝土结构时，混凝土强度等级有什么要求？",
+            "现金柜台钢筋混凝土柜体的钢筋直径和间距应满足哪些标准？",
+            "现金柜台钢筋混凝土柜体的厚度、高度及钢筋连接方式有哪些规定？"
+          ]
+        },
+        {
+          "chunk_index": 10,
+          "chunk_id": "8ece8bf0-7901-4d99-8eb3-6eaf6aa36c2c",
+          "content_chars": 289,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "柜体采用钢板结构时前后两面钢板的厚度和抗拉屈服强度标准是多少？",
+            "钢板结构柜体的加强支撑应满足哪些间距和规格要求？",
+            "钢板结构柜体与地面或墙面连接时对螺栓数量和直径有什么要求？"
+          ]
+        },
+        {
+          "chunk_index": 11,
+          "chunk_id": "aae20829-edd8-4b4d-b432-f1f0ccbc5f2b",
+          "content_chars": 376,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "透明防护板的单块宽度、高度和面积分别有什么限制要求？",
+            "透明防护板上方的金属防护栏应采用什么规格的钢筋，间距和安装方向有何要求？",
+            "透明防护板的框架立柱和框架材料规格有哪些具体要求？"
+          ]
+        },
+        {
+          "chunk_index": 12,
+          "chunk_id": "1e499db2-2bc2-4c11-bb2c-2e05aa3950ac",
+          "content_chars": 62,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "浙江泰隆商业银行安全保卫工作的人防操作手册适用范围是什么？",
+            "浙江泰隆商业银行的人防操作参考依据来自哪份文件？",
+            "浙江泰隆商业银行安全保卫人防操作手册适用于哪些工作场景？"
+          ]
+        },
+        {
+          "chunk_index": 13,
+          "chunk_id": "a87cd28b-cfc2-4bca-a371-697d3ba17526",
+          "content_chars": 324,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "人防的定义是什么？",
+            "警戒在银行安全防护中指的是什么？",
+            "银行清机加钞和压力测试分别是什么？"
+          ]
+        },
+        {
+          "chunk_index": 14,
+          "chunk_id": "4bd26843-8178-43c4-849a-a375445a4506",
+          "content_chars": 358,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "“平安泰隆”创建活动的指导思想是什么？",
+            "“平安泰隆”创建活动在责任年度内的创建目标是什么？",
+            "“平安泰隆”创建活动的发动阶段需要完成哪些工作？"
+          ]
+        },
+        {
+          "chunk_index": 15,
+          "chunk_id": "7d3bd98c-9bd8-4212-9a57-7b7e5f9b5462",
+          "content_chars": 353,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "“平安泰隆”创建活动的分解实施阶段具体需要做什么？",
+            "各分行如何按照总行“平安泰隆”创建考核内容落实工作并做好痕迹记录？",
+            "“平安泰隆”创建活动中分解实施阶段的工作痕迹记录应如何开展？"
+          ]
+        },
+        {
+          "chunk_index": 16,
+          "chunk_id": "d4fb3290-48d3-4e31-9b33-c4dfc65ba107",
+          "content_chars": 367,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "“平安泰隆”创建考核验收阶段各分行需要做哪些工作？",
+            "“平安泰隆”创建自查自评阶段发现问题后应如何整改？",
+            "银行班前安全检查中，外围检查需要重点排查哪些安全隐患？"
+          ]
+        },
+        {
+          "chunk_index": 17,
+          "chunk_id": "a417feff-0110-4d78-9245-52a3e46129e8",
+          "content_chars": 367,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "银行班前安全检查中，外围检查需要重点查看哪些部位和异常情形？",
+            "银行自助机具检查时，需要排查哪些设备部位被破坏或被加装非法装置的情况？",
+            "银行班前安全检查中，如何检查自助机具机身、防护舱及出钞口的异常情况？"
+          ]
+        },
+        {
+          "chunk_index": 18,
+          "chunk_id": "27f2cc80-6851-4f2e-a9e3-db3801bf81d4",
+          "content_chars": 259,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "自助机具的报警按钮是否必须安装？",
+            "自助机具对讲功能多久测试一次，语音不清楚时如何判断？",
+            "自助机具机身和防护舱上张贴非法告示、出钞口被堵塞应如何检查？"
+          ]
+        },
+        {
+          "chunk_index": 19,
+          "chunk_id": "b0e8035a-98b4-402b-972d-74cc7e4fbb97",
+          "content_chars": 359,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "自助银行防护舱的防诈骗语音提醒应包含哪些内容？",
+            "如何检查防护舱的自动落锁与远程闭锁功能是否正常？",
+            "防护舱门锁具自动落锁的检查应在什么时机进行？"
+          ]
+        },
+        {
+          "chunk_index": 20,
+          "chunk_id": "21c0cdfb-729e-4c74-9f0c-214bc4af07e8",
+          "content_chars": 279,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "自助大厅发现可疑物品时应如何处置？",
+            "银行自助区的报警防护罩和报警键盘应如何检查？",
+            "银行布撤防密码多久需要更换一次？"
+          ]
+        },
+        {
+          "chunk_index": 21,
+          "chunk_id": "0f9be87b-4129-4d6f-8973-a33c75b89a80",
+          "content_chars": 273,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "银行网点保安员的到岗和下班时间应如何安排？",
+            "银行保安员日常值勤时的警容警貌和着装有哪些规范要求？",
+            "银行保安员上岗时需要配备哪些装备和自卫器械？"
+          ]
+        },
+        {
+          "chunk_index": 22,
+          "chunk_id": "dadd06b8-7084-4f33-ac96-65e70cc07a17",
+          "content_chars": 311,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "保安员如何维护营业场所及停车场的正常秩序？",
+            "保安员在营业大厅巡查时如何发现和防范可疑现象？",
+            "保安员如何引导“一米线”区域并提醒客户保管好个人财物？"
+          ]
+        },
+        {
+          "chunk_index": 23,
+          "chunk_id": "9fd2bdc4-8853-473f-a5ae-e9188c09780c",
+          "content_chars": 381,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "银行网点保安员巡查时对自助机具的巡查频率和内容包括哪些？",
+            "运钞车到达银行网点前，保安员需要做好哪些清障和防护准备工作？",
+            "银行网点押运交接警戒时，保安员在款箱交接和核对车辆方面有哪些禁止事项？"
+          ]
+        },
+        {
+          "chunk_index": 24,
+          "chunk_id": "4fe3cb65-86b0-407c-a4c6-ac63056e6ff1",
+          "content_chars": 372,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "干粉灭火器的构造包括哪些部分？",
+            "干粉灭火器的检查方法有哪些步骤？",
+            "如何判断干粉灭火器的压力指针是否正常？"
+          ]
+        },
+        {
+          "chunk_index": 25,
+          "chunk_id": "bdcabb7b-5184-4931-b9df-bada741a82ca",
+          "content_chars": 346,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "干粉灭火器的压力指针在绿色、黄色和红色区域分别代表什么状态？",
+            "如何检查干粉灭火器的瓶体外观和喷管部件是否完好？",
+            "干粉灭火器日常检查需要查看哪些项目来判断其是否正常？"
+          ]
+        },
+        {
+          "chunk_index": 26,
+          "chunk_id": "7bf1bac8-413e-4723-a616-9daae626c88a",
+          "content_chars": 327,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "干粉灭火器的正确使用方法和操作步骤是什么？",
+            "干粉灭火器和二氧化碳灭火器分别应多久检测一次，罐体有效期和报废规定是什么？",
+            "如何检查干粉灭火器和二氧化碳灭火器是否处于正常可用状态？"
+          ]
+        },
+        {
+          "chunk_index": 27,
+          "chunk_id": "4feb7692-ec70-4e6b-ae0e-2e9e5cd21af7",
+          "content_chars": 358,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "二氧化碳灭火器的喷管部件检查包括哪些内容？",
+            "二氧化碳灭火器如何通过称重校验判断是否欠压？",
+            "二氧化碳灭火器的罐体有效期是多久，到期后如何处理？"
+          ]
+        },
+        {
+          "chunk_index": 28,
+          "chunk_id": "eb6f301a-5215-4d73-b93c-95e4b7ca44a3",
+          "content_chars": 374,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "二氧化碳灭火器的正确持握方式和使用方法是什么？",
+            "使用二氧化碳灭火器时喇叭筒应该调整到什么角度？",
+            "二氧化碳灭火器灭火时应站在什么位置、距离火源多远？"
+          ]
+        },
+        {
+          "chunk_index": 29,
+          "chunk_id": "6240674c-f567-4a09-8b91-5cacb0488c6d",
+          "content_chars": 342,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "火灾防毒面具使用前需要检查哪些项目？",
+            "如何检查火灾防毒面具的气密性？",
+            "火灾逃生面具拆封后应如何检查滤毒罐和滤毒盒？"
+          ]
+        },
+        {
+          "chunk_index": 30,
+          "chunk_id": "0bac09cd-0baa-49ea-bee9-f2d8519eb94d",
+          "content_chars": 358,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何检查火灾防毒面具全套的气密性？",
+            "火灾防毒面具气密性检查时如何堵住滤毒罐进气孔？",
+            "火灾防毒面具戴好后堵住滤毒罐深吸气，没有空气进入说明什么？"
+          ]
+        },
+        {
+          "chunk_index": 31,
+          "chunk_id": "8245550d-0ef1-4fe6-9107-eb54c1b32d85",
+          "content_chars": 76,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何检查火灾防毒面具的气密性是否合格？",
+            "防毒面具气密性检查时没有空气进入说明什么？",
+            "面具气密性不合格时应该如何处理或更换？"
+          ]
+        },
+        {
+          "chunk_index": 32,
+          "chunk_id": "ee3094b6-7288-4d78-8b4b-f99343acb193",
+          "content_chars": 375,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "火灾防毒面具的正确使用步骤是什么？",
+            "火灾防烟面具的有效防护时间和有效期是多久？",
+            "如何检查火灾防毒面具的真空包装是否完好？"
+          ]
+        },
+        {
+          "chunk_index": 33,
+          "chunk_id": "6d2601fe-71cf-4927-bc4d-30e950b739b5",
+          "content_chars": 290,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "消火栓日常检查需要查看哪些部件是否完好？",
+            "消防栓内的干粉灭火器和手动报警器应该如何检查？",
+            "室内消火栓的正确使用步骤是什么？"
+          ]
+        },
+        {
+          "chunk_index": 34,
+          "chunk_id": "3a431484-0095-4779-b047-dbe1b5649027",
+          "content_chars": 275,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "消防栓的正确使用方法是什么？",
+            "消防卷盘的使用步骤是怎样的？",
+            "消防卷盘使用时先打开哪个阀门？"
+          ]
+        },
+        {
+          "chunk_index": 35,
+          "chunk_id": "9d5756b4-8d9e-49a5-9c62-728c82daf1d5",
+          "content_chars": 307,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "烟温感探测器的日常检查包括哪些内容？",
+            "喷淋头的日常检查需要确认哪些事项？",
+            "如何判断烟温感保护罩是否已正确摘除？"
+          ]
+        },
+        {
+          "chunk_index": 36,
+          "chunk_id": "3ff37f84-5860-456f-af0d-b4bb8a070c3a",
+          "content_chars": 356,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "消防安全检查中喷淋头的外观检查要点有哪些？",
+            "防火门日常检查需要关注哪些项目？",
+            "安全出口指示牌在停电和非停电状态下如何检查？"
+          ]
+        },
+        {
+          "chunk_index": 37,
+          "chunk_id": "7ca4cfe9-7f09-4779-b347-4b459a5ce40e",
+          "content_chars": 301,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "安全出口指示牌在停电和非停电状态下分别应如何检查是否正常？",
+            "应急照明灯停电后如何确认能正常启动照明？",
+            "灭火预案中灭火行动组和疏散引导组应如何合理分配成员？"
+          ]
+        },
+        {
+          "chunk_index": 38,
+          "chunk_id": "be1b3d1c-bfd4-425e-abcd-3accf5357bc7",
+          "content_chars": 338,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "火灾发生时现场工作人员如何自发组成灭火救援第一战斗力？",
+            "消防控制室接到火灾报警后应按什么程序处置并通知志愿消防队？",
+            "志愿消防队到场后如何组成灭火救援第二战斗力并配合第一战斗力量？"
+          ]
+        },
+        {
+          "chunk_index": 39,
+          "chunk_id": "f6713bd8-aaa1-460f-9686-a3a2ac346f57",
+          "content_chars": 320,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "志愿消防队在火灾救援中承担什么职责，如何与第一战斗力量配合？",
+            "公安消防队到达后形成第几战斗力量，现场其他力量应如何协助？",
+            "发生火灾时员工疏散和物资疏散的先后顺序及注意事项是什么？"
+          ]
+        },
+        {
+          "chunk_index": 40,
+          "chunk_id": "cb5defed-fe9d-4176-8e5a-b65c05b6c56e",
+          "content_chars": 354,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "火灾发生时如何安排员工疏散和物资疏散的先后顺序？",
+            "防火安全员在火灾疏散中如何引导人员并维护现场秩序？",
+            "火灾疏散时如何选择逃生路线并确保不遗漏被困人员？"
+          ]
+        },
+        {
+          "chunk_index": 41,
+          "chunk_id": "b251f161-aade-4f90-8958-569500968699",
+          "content_chars": 131,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "火灾疏散时，疏散路径应遵循什么原则？向下逃生受阻后该怎么办？",
+            "消防队到达火场后，现场疏散人员应如何配合指挥？",
+            "火灾发生时，疏散逃生应优先选择向下疏散还是其他逃生途径？"
+          ]
+        },
+        {
+          "chunk_index": 42,
+          "chunk_id": "3dafd2c8-b8b3-4744-81df-d0a9edd4119d",
+          "content_chars": 372,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "消防队到达火场后，现场人员应如何配合公安消防人员进行疏散工作？",
+            "银行技防建设中IPC、NVR、CVR分别是什么设备？",
+            "如何计算监控路数所需的硬盘容量？"
+          ]
+        },
+        {
+          "chunk_index": 43,
+          "chunk_id": "0ccbcde9-f936-4ba9-b7ae-98c7d85530bd",
+          "content_chars": 354,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "什么是磁盘阵列及其在安防监控中的用途？",
+            "什么是业务库，业务库建设评估有哪些要求？",
+            "银行支行技防建设常用哪些设备，新支行建设步骤是什么？"
+          ]
+        },
+        {
+          "chunk_index": 44,
+          "chunk_id": "1769bb0c-9abc-454e-9731-21b1d2f97530",
+          "content_chars": 384,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "通用监控摄像机的安装流程是什么？",
+            "半球类监控摄像机如何安装？",
+            "枪机类监控摄像机如何安装？"
+          ]
+        },
+        {
+          "chunk_index": 45,
+          "chunk_id": "d33fd84f-a03f-4d62-9ca5-2f33e7fbb7a6",
+          "content_chars": 137,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "温控类监控摄像头如何安装？",
+            "识别类监控摄像头如何安装？",
+            "分析类监控摄像头如何安装？"
+          ]
+        },
+        {
+          "chunk_index": 46,
+          "chunk_id": "0c774197-25ad-4e08-bae8-25db6ebee161",
+          "content_chars": 374,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "报警主机和报警探头应该如何安装？",
+            "报警信号如何传送至监控中心？",
+            "报警布防键盘如何操作使用？"
+          ]
+        },
+        {
+          "chunk_index": 47,
+          "chunk_id": "54d247b4-f876-4fa5-a665-710f34c00c56",
+          "content_chars": 384,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "门禁一体机应该如何安装？",
+            "监控中心的LED屏和拼接屏如何安装？",
+            "智慧消防有哪几种建设模式，分别适用于什么场景？"
+          ]
+        },
+        {
+          "chunk_index": 48,
+          "chunk_id": "9070dbce-1d88-4b65-9d25-1c91abb770bb",
+          "content_chars": 365,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "支行超脑的配置方法是什么？",
+            "新购录像机如何添加镜头？",
+            "如何配置防护舱内智能双目和自助大厅智能三目？"
+          ]
+        },
+        {
+          "chunk_index": 49,
+          "chunk_id": "a5243505-af40-4423-881c-dcec2efe91c4",
+          "content_chars": 359,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "平台角色用户配置有哪些要求？",
+            "平台怎么添加编码设备？",
+            "如何配置录像计划？"
+          ]
+        },
+        {
+          "chunk_index": 50,
+          "chunk_id": "85aef32e-a592-4ee1-9197-b0ff9c13c2eb",
+          "content_chars": 382,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何将监控摄像头添加至平台？",
+            "如何将报警设备添加至平台？",
+            "如何将防护舱设备添加至平台并配置联动功能？"
+          ]
+        },
+        {
+          "chunk_index": 51,
+          "chunk_id": "9813904a-8414-4973-ab5c-b5fe8ca34f61",
+          "content_chars": 380,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何将车辆信息添加至平台？",
+            "如何以人员照片搜索监控录像？",
+            "电视墙监控图像上墙配置方法是什么？"
+          ]
+        },
+        {
+          "chunk_index": 52,
+          "chunk_id": "d5265283-5971-4f44-b5f0-eb07432a8a2b",
+          "content_chars": 382,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何将人脸服务器添加至平台？",
+            "如何将抓拍机添加至平台并查询人脸、车牌抓拍历史记录？",
+            "如何添加预警人员图片以实现实时报警？"
+          ]
+        },
+        {
+          "chunk_index": 53,
+          "chunk_id": "1355adb9-764f-4476-beac-563bb9f27cee",
+          "content_chars": 119,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控平台突然变得很卡应该怎么办？",
+            "设备校时不准如何解决？",
+            "报警主机离线怎么处理？"
+          ]
+        },
+        {
+          "chunk_index": 54,
+          "chunk_id": "52a4ec3e-8627-4d77-b39c-162134a1176f",
+          "content_chars": 211,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "银行监控平台操作手册主要涵盖哪些内容？",
+            "监控设备的安装、调试和系统搭建如何操作？",
+            "如何创建和管理监控平台的系统用户账户？"
+          ]
+        },
+        {
+          "chunk_index": 55,
+          "chunk_id": "56fe0239-3605-4e87-9025-8477a5c7db41",
+          "content_chars": 380,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "IPC网络摄像机是什么，在监控平台中如何归类和管理？",
+            "NVR网络视频录像机是什么，在视频监控系统中承担什么功能？",
+            "IPC和NVR在视频监控系统中如何协同工作完成录像存储和转发？"
+          ]
+        },
+        {
+          "chunk_index": 56,
+          "chunk_id": "741c2f02-c3ab-4b78-a4df-c6f99a729eec",
+          "content_chars": 252,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CVR视频中心存储是什么，它与NVR有什么区别？",
+            "CVR视频中心存储设备由哪些技术发展而来？",
+            "CVR视频中心存储适用于哪些监控场景？"
+          ]
+        },
+        {
+          "chunk_index": 57,
+          "chunk_id": "72642594-0af8-445d-a72b-107b93e24fc7",
+          "content_chars": 350,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控摄像头中帧率、分辨率和码流分别代表什么含义？",
+            "码流大小与监控画面质量之间有什么关系？",
+            "监控视频的帧率和分辨率设置分别影响哪些应用场景？"
+          ]
+        },
+        {
+          "chunk_index": 58,
+          "chunk_id": "f1128303-7c12-443f-a76d-7e8a716a6e5a",
+          "content_chars": 382,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "视频监控码流大小与画面质量、存储容量之间有什么关系？",
+            "视频监控录像存储容量如何根据摄像头码流计算？",
+            "H.264和H.265编码摄像头在码流和存储容量上有什么区别？"
+          ]
+        },
+        {
+          "chunk_index": 59,
+          "chunk_id": "d2ae2d1d-3c83-4816-9a6c-f43d4d8eda6f",
+          "content_chars": 339,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "200万像素H.264摄像头存储一天录像需要占用多少硬盘容量？",
+            "200万像素H.265摄像头存储一天录像需要占用多少硬盘容量？",
+            "高清网络摄像头的三码流技术中主码流、子码流和辅码流分别有什么用途？"
+          ]
+        },
+        {
+          "chunk_index": 60,
+          "chunk_id": "560f1921-ad37-4635-b870-3f3b48e322aa",
+          "content_chars": 269,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "帧率在视频监控中有什么作用？",
+            "监控摄像头的帧率高低对画面流畅度有什么影响？",
+            "为什么高速公路抓拍摄像头需要配置高帧率摄像头？"
+          ]
+        },
+        {
+          "chunk_index": 61,
+          "chunk_id": "db29c964-cbb2-45f5-bd71-fd2b7eeac8b5",
+          "content_chars": 378,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "摄像头分辨率是什么意思，1920X1080代表多少像素？",
+            "监控摄像头常见的分辨率有哪些，长宽比通常是多少？",
+            "调试摄像头参数时，帧率、码流和分辨率分别起什么作用？"
+          ]
+        },
+        {
+          "chunk_index": 62,
+          "chunk_id": "59993e39-69e7-4d72-ba0b-b42e76b0636d",
+          "content_chars": 344,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何检查摄像头与网络连接是否正常？",
+            "摄像头IP地址、网关和子网掩码应如何正确设置？",
+            "如何测试网络带宽是否满足摄像头视频传输需求？"
+          ]
+        },
+        {
+          "chunk_index": 63,
+          "chunk_id": "3c48932d-4080-41d2-8b72-3f0bb649101f",
+          "content_chars": 313,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何检查监控视频图像是否正常并排查模糊、抖动或颜色失真问题？",
+            "如何通过查看监控系统日志来发现和解决潜在故障？",
+            "如何利用监控系统的报告和统计功能进行系统巡检和异常管理？"
+          ]
+        },
+        {
+          "chunk_index": 64,
+          "chunk_id": "d9e4fbb2-16bb-4718-858f-1559fa7db052",
+          "content_chars": 350,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控视频存储中哪些因素决定录像能保存多久？",
+            "监控摄像机的主码流和子码流分别有什么用途？",
+            "硬盘实际可用于存储监控视频的容量占总容量的多少？"
+          ]
+        },
+        {
+          "chunk_index": 65,
+          "chunk_id": "6eeebd38-a680-4875-93c1-afbcf6547dde",
+          "content_chars": 356,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控录像单日容量如何根据主码流和通道数计算？",
+            "硬盘实际可用于存储监控视频的容量系数是多少？",
+            "未开启智能编码时，录像天数如何根据硬盘容量和主码流计算？"
+          ]
+        },
+        {
+          "chunk_index": 66,
+          "chunk_id": "7abf518a-aca3-4445-9724-01f1b0ada8f5",
+          "content_chars": 300,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "1个200万像素摄像头在4M主码流下每天需要多少硬盘容量？",
+            "不同监控摄像头路数和码率下每天录像容量如何计算？",
+            "2TB硬盘在1路、4路、8路摄像头和2M、4M码率下分别能录像多少天？"
+          ]
+        },
+        {
+          "chunk_index": 67,
+          "chunk_id": "3b4cd1ba-a877-415f-8b79-cf0d28d0786a",
+          "content_chars": 174,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "16路监控摄像头在2M和4M码率下每天分别占用多少录像容量？",
+            "不同路数的监控摄像头硬盘录像容量如何计算？",
+            "2TB硬盘在不同码率和摄像头路数下能录制多少天监控视频？"
+          ]
+        },
+        {
+          "chunk_index": 68,
+          "chunk_id": "4cb36c6d-5d5f-4e56-a77a-a334d6984d7f",
+          "content_chars": 79,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "16路监控摄像头每天分别产生多少录像存储容量？",
+            "N路监控摄像头每天需要多少硬盘存储容量？",
+            "不同路数和码率的监控摄像头录像能保存多少天？"
+          ]
+        },
+        {
+          "chunk_index": 69,
+          "chunk_id": "f3a8f390-9cf3-43c8-832a-58c8992c9863",
+          "content_chars": 309,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "4个200万像素摄像机保存7天监控视频需要多大硬盘容量？",
+            "4路100万像素摄像机保存30天监控录像需要多大硬盘容量？",
+            "摄像机开启H.265+智能编码后每天录像存储占用多少容量？"
+          ]
+        },
+        {
+          "chunk_index": 70,
+          "chunk_id": "41fd6e6b-db83-4af9-897d-33b158e67bda",
+          "content_chars": 301,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "200万像素摄像机开启H.265+智能编码后每天录像存储占用多少GB？",
+            "2TB硬盘在H.265+编码下能支持多少路200万像素摄像机录像多少天？",
+            "不同路数的监控摄像机在H.265+编码下录像存储容量和保存天数如何计算？"
+          ]
+        },
+        {
+          "chunk_index": 71,
+          "chunk_id": "ed47d17c-719e-448f-97c3-33a1db1054b5",
+          "content_chars": 299,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "技防设计图在银行网点建设中如何编制和调整？",
+            "银行营业场所和重点部位的视频监控覆盖有哪些标准要求？",
+            "银行自助大厅、ATM机和重控室的智能分析及安防配置要求是什么？"
+          ]
+        },
+        {
+          "chunk_index": 72,
+          "chunk_id": "b893d263-6c97-4071-af91-9267628d9767",
+          "content_chars": 382,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "银行技防建设预算总金额如何计算？",
+            "磁盘阵列（RAID）是什么，有什么用途？",
+            "技防设备选型和预算编制需要依据哪些资料？"
+          ]
+        },
+        {
+          "chunk_index": 73,
+          "chunk_id": "9a0712f4-a9e0-4564-9860-e9448d7e15b0",
+          "content_chars": 197,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "磁盘阵列（RAID）是什么？它的工作原理和主要用途是什么？",
+            "磁盘阵列如何利用同位检查在硬盘故障时保证数据仍可读出？",
+            "常见的磁盘阵列类型有哪些，RAID0 有什么特点和风险？"
+          ]
+        },
+        {
+          "chunk_index": 74,
+          "chunk_id": "2d372052-d9ca-43b9-adc2-c79c55e1584b",
+          "content_chars": 375,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "磁盘阵列（RAID）的基本原理是什么，为什么任意一块硬盘故障时仍能读出数据？",
+            "RAID0技术是如何提升硬盘读写性能的，它存在哪些数据安全风险？",
+            "RAID0与RAID1在数据存储方式和数据安全性方面有什么区别？"
+          ]
+        },
+        {
+          "chunk_index": 75,
+          "chunk_id": "7c8ce558-2087-414c-b91e-e6420cc0d696",
+          "content_chars": 314,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "RAID1技术如何通过数据镜像提升硬盘设备的数据安全性？",
+            "RAID1磁盘阵列中单块硬盘发生故障后如何自动恢复数据？",
+            "RAID1与RAID0在数据存储方式和安全性方面有什么区别？"
+          ]
+        },
+        {
+          "chunk_index": 76,
+          "chunk_id": "eb9862be-8b56-4a09-8cc0-eb7b95f2cfc5",
+          "content_chars": 263,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "RAID1技术的硬盘空间真实可用率是多少？",
+            "RAID1技术为什么会导致硬盘设备利用率下降？",
+            "RAID1技术对系统计算负载有什么影响？"
+          ]
+        },
+        {
+          "chunk_index": 77,
+          "chunk_id": "eaec9183-fc2b-4b0d-87fd-2ae94c47aca8",
+          "content_chars": 378,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "RAID5技术是如何通过奇偶校验信息实现数据重建的？",
+            "RAID5磁盘阵列的奇偶校验信息存储在哪些硬盘设备上？",
+            "RAID5技术在读写速度、数据安全性与存储成本之间是如何权衡的？"
+          ]
+        },
+        {
+          "chunk_index": 78,
+          "chunk_id": "4aa62a6f-5f33-405d-8ba0-13d46fbac120",
+          "content_chars": 57,
+          "status": "not_attempted",
+          "reason": "chunk has only markdown image references after image stripping",
+          "questions": []
+        },
+        {
+          "chunk_index": 79,
+          "chunk_id": "d865cfb1-cd20-4111-9ffe-a6a4f95b8fdd",
+          "content_chars": 285,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "银行业务库的定义和主要用途是什么？",
+            "根据《银行安全防范要求》（GA38-2021），业务库按库存现金量分为哪几类？",
+            "四类业务库的库存现金标准是多少？"
+          ]
+        },
+        {
+          "chunk_index": 80,
+          "chunk_id": "da0ffdb9-6352-476d-8415-c9190b2da54e",
+          "content_chars": 284,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "业务库建设选址评估需要综合考虑哪些方面的要素？",
+            "业务库选址在地形地质方面有哪些禁止条件和要求？",
+            "业务库选址在周边环境和交通状况方面应注意哪些问题？"
+          ]
+        },
+        {
+          "chunk_index": 81,
+          "chunk_id": "d880f63c-d17e-4d6b-8e07-616499df5b1d",
+          "content_chars": 276,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "业务库选址在安全防范方面需要满足哪些条件？",
+            "旧建筑改造为业务库时对原有建筑物的安防基础设施有什么要求？",
+            "业务库在规划设计方面如何统筹主体库房与辅助用房的分区管理？"
+          ]
+        },
+        {
+          "chunk_index": 82,
+          "chunk_id": "6cc72e1e-95ff-4907-9b97-6a44166c3083",
+          "content_chars": 346,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "银行支行监控系统常用设备包括哪些？",
+            "硬盘录像机16路、32路、64路机型应如何选择？",
+            "银行网点不同区域摄像机应分别选用什么机型？"
+          ]
+        },
+        {
+          "chunk_index": 83,
+          "chunk_id": "9debc3b4-27f0-4ef7-b689-467769743503",
+          "content_chars": 207,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "新支行技防建设需要哪些设备，各设备选型有什么建议？",
+            "新支行建设从租赁装修到方案审核的完整步骤是什么？",
+            "二级报警系统主机和红外探头应如何选型配置？"
+          ]
+        },
+        {
+          "chunk_index": 84,
+          "chunk_id": "6b252a5e-d0a7-47c5-98b8-4c7563d5d851",
+          "content_chars": 356,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控工程服务商编制初步设计方案及预算后由谁审核？",
+            "行政审批阶段保卫管理岗需要收集哪些材料？",
+            "新建、改建金融机构营业场所安全防范设施建设方案审批需提交哪些材料？"
+          ]
+        },
+        {
+          "chunk_index": 85,
+          "chunk_id": "48b46854-0107-4182-9acb-93c35652d65b",
+          "content_chars": 234,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "金融机构营业场所安全防范设施建设完成后，保卫管理岗需要收集哪些公安部门验收材料？",
+            "金融机构安全防范设施验收通过后如何取得《安全防范设施合格证》？",
+            "金融机构技防工程施工建设期间保卫管理岗的职责是什么？"
+          ]
+        },
+        {
+          "chunk_index": 86,
+          "chunk_id": "50cb6db9-e2db-4e56-8d2d-c00be46e8c90",
+          "content_chars": 328,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "人脸抓拍机安装时如何选择合适的环境和光照条件？",
+            "人脸抓拍摄像机的安装位置和角度有哪些具体要求？",
+            "如何保证人脸抓拍机正面抓拍人脸并避免人员遮挡？"
+          ]
+        },
+        {
+          "chunk_index": 87,
+          "chunk_id": "d4d416af-d7dc-4e7c-a4af-e3cea6f86587",
+          "content_chars": 372,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "人脸抓拍摄像机的镜头焦距如何根据监控距离和摄像机像素进行选择？",
+            "人脸抓拍摄像机的安装高度如何根据俯视角度和监控距离计算？",
+            "人脸抓拍摄像机安装时对俯视角度和人脸像素覆盖有什么要求？"
+          ]
+        },
+        {
+          "chunk_index": 88,
+          "chunk_id": "8ff04722-4030-4424-95f8-1a1bce02d689",
+          "content_chars": 186,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "人脸抓拍摄像机规则配置时如何启用规则并划定人脸抓拍范围？",
+            "人脸抓拍摄像机的安装高度如何根据俯视角度和监控距离计算？",
+            "人脸抓拍场景下摄像机推荐的俯视角度是多少，如何避免人员前后遮挡人脸？"
+          ]
+        },
+        {
+          "chunk_index": 89,
+          "chunk_id": "d8be4d57-b2d6-4f33-bc00-c16efd96a9e4",
+          "content_chars": 207,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "人脸抓拍摄像机的安装高度和抓拍距离应如何根据镜头焦段选择？",
+            "人脸抓拍摄像机安装位置及镜头参数查询表包含哪些内容？",
+            "人脸抓拍安装示意图展示了哪些摄像机安装要点？"
+          ]
+        },
+        {
+          "chunk_index": 90,
+          "chunk_id": "57e47278-c244-43f9-a870-35e23cb1b92c",
+          "content_chars": 230,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "7AXX人脸抓拍摄像机在不同镜头焦段下的安装高度范围是多少？",
+            "7AXX摄像机使用2.8-12mm镜头时，抓拍距离和检测宽度上限分别是多少？",
+            "7AXX摄像机使用8-32mm镜头时，安装高度和抓拍距离如何设置？"
+          ]
+        },
+        {
+          "chunk_index": 91,
+          "chunk_id": "997efbb6-7d52-4111-b6b9-80b5b270735f",
+          "content_chars": 232,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "400万像素摄像机搭配8-32mm镜头时的安装高度和抓拍距离范围是多少？",
+            "400万像素摄像机使用2.8-12mm镜头时检测宽度上限和抓拍距离是多少？",
+            "不同镜头焦段对400万像素摄像机的安装高度和抓拍距离有什么影响？"
+          ]
+        },
+        {
+          "chunk_index": 92,
+          "chunk_id": "af7d2970-6948-45ef-b31b-dfce68500262",
+          "content_chars": 239,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "600万像素摄像机的镜头焦段和安装高度范围是多少？",
+            "71XX型号摄像机的抓拍距离最近和最远分别是多少米？",
+            "不同分辨率摄像机的检测宽度上限和抓拍距离如何选择？"
+          ]
+        },
+        {
+          "chunk_index": 93,
+          "chunk_id": "39da65f6-f70d-4dde-9619-42dbd20ded67",
+          "content_chars": 230,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "人脸抓拍摄像机的镜头焦段、安装高度和抓拍距离应如何选择？",
+            "人脸抓拍相机在不同分辨率下的检测宽度上限和抓拍距离范围是多少？",
+            "人脸抓拍设备的安装高度最低和最高分别有什么要求？"
+          ]
+        },
+        {
+          "chunk_index": 94,
+          "chunk_id": "5a334a42-dc72-4c00-9ea9-0b1e9d671018",
+          "content_chars": 344,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "人脸抓拍在营业场所的哪些部位必须强制安装？",
+            "人脸抓拍摄像机的安装高度和抓拍距离应如何选择？",
+            "600万像素人脸抓拍摄像机的检测宽度上限是多少？"
+          ]
+        },
+        {
+          "chunk_index": 95,
+          "chunk_id": "c4218b2f-c416-497b-89f2-c9d73ba065de",
+          "content_chars": 111,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "厨房是否属于强制安装监控的部位？",
+            "外围区域是否必须强制安装监控设备？",
+            "重空室出入口、资料室和档案室是否要求强制安装监控？"
+          ]
+        },
+        {
+          "chunk_index": 96,
+          "chunk_id": "18705aa5-f3b2-42b7-8672-0bacb30d09cf",
+          "content_chars": 351,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控摄像机安装前如何根据设计图纸确定安装位置？",
+            "监控摄像机安装支架有哪些类型，如何选择合适的支架？",
+            "监控摄像机安装的通用流程包括哪些步骤？"
+          ]
+        },
+        {
+          "chunk_index": 97,
+          "chunk_id": "028a035b-c763-4798-b408-db5b91105293",
+          "content_chars": 290,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控摄像机安装时如何选择位置和安装支架？",
+            "监控摄像机的电源线和网络线应如何正确连接？",
+            "监控摄像机安装完成后如何调整角度焦距并进行测试调试？"
+          ]
+        },
+        {
+          "chunk_index": 98,
+          "chunk_id": "5bf01c4a-9da0-437a-a847-597ecb3a86e3",
+          "content_chars": 278,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "半球类监控摄像机的外观分为哪几种机型？",
+            "半球类监控摄像机各机型的外观是什么样的？",
+            "半球类监控摄像机的机型1和机型2外观如何区分？"
+          ]
+        },
+        {
+          "chunk_index": 99,
+          "chunk_id": "888a6d6b-1848-4a51-8946-75998964307a",
+          "content_chars": 329,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "网络摄像机底座接口的A类、B类和C类有什么区别？",
+            "网络摄像机的MicroSD卡槽有什么作用？",
+            "如何通过RESET按键将网络摄像机恢复出厂设置？"
+          ]
+        },
+        {
+          "chunk_index": 100,
+          "chunk_id": "611706cb-7784-447a-9f10-58afa68d7490",
+          "content_chars": 379,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "机型1和机型2的底座接口分为哪几类？",
+            "A类、B类和C类底座接口分别对应哪种机型？",
+            "如何查看机型1和机型2各类底座接口的示意图？"
+          ]
+        },
+        {
+          "chunk_index": 101,
+          "chunk_id": "1789bcd9-0f59-43f6-9938-259ae7b03221",
+          "content_chars": 355,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "机型1支持HDMI输出时底座接口是什么样？",
+            "机型1支持光纤传输时底座接口是什么样？",
+            "机型1支持SDI传输时底座接口是什么样？"
+          ]
+        },
+        {
+          "chunk_index": 102,
+          "chunk_id": "eb0de045-400a-4a85-a2e3-cfff714b1b6b",
+          "content_chars": 356,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 103,
+          "chunk_id": "bfb6220e-f6cb-4677-a811-2833a49d972b",
+          "content_chars": 332,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 104,
+          "chunk_id": "6f71d270-33b8-48e1-ba9a-00e3d8631db9",
+          "content_chars": 372,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 105,
+          "chunk_id": "d952980f-4c9e-4617-a45f-2419e81d99c3",
+          "content_chars": 304,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 106,
+          "chunk_id": "c460176d-5f29-4060-bee6-f786dfb12fd8",
+          "content_chars": 339,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 107,
+          "chunk_id": "ed0a21bc-8014-4a31-8022-09817130d833",
+          "content_chars": 292,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 108,
+          "chunk_id": "bfee5e19-0a0d-42d9-b0a4-059ebb60d46a",
+          "content_chars": 234,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 109,
+          "chunk_id": "a6de62c7-07e3-4c81-969b-64fdd468e0cb",
+          "content_chars": 292,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 110,
+          "chunk_id": "b43f2586-aa8c-4278-ba0a-1e65b3472d33",
+          "content_chars": 249,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 111,
+          "chunk_id": "8e227800-0331-4955-af0b-87fa9fa3dbc6",
+          "content_chars": 304,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 112,
+          "chunk_id": "0e5e3ebb-b888-4775-9ade-fff980ed40cd",
+          "content_chars": 310,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 113,
+          "chunk_id": "7da71952-82e7-4ca7-832b-b02c85d05e4a",
+          "content_chars": 371,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 114,
+          "chunk_id": "45dc0ebc-1b9f-4be4-81e6-a3e5ec82349d",
+          "content_chars": 378,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 115,
+          "chunk_id": "94896872-3d1e-4770-a022-6331bf15b21a",
+          "content_chars": 316,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 116,
+          "chunk_id": "9162102a-3fd1-445d-9021-22d53c359a49",
+          "content_chars": 310,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 117,
+          "chunk_id": "5a822323-bfeb-493b-8edb-6c0f715b9980",
+          "content_chars": 196,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 118,
+          "chunk_id": "66f184c5-70e4-4f76-bbaf-4f21daab8764",
+          "content_chars": 316,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 119,
+          "chunk_id": "325c7b42-a47c-4aa7-9514-c64459d7b1b5",
+          "content_chars": 383,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 120,
+          "chunk_id": "37fcef4a-f222-4d47-9c05-7969ef4b8572",
+          "content_chars": 376,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 121,
+          "chunk_id": "e5505c0c-fbe4-4da5-b407-f71186946474",
+          "content_chars": 345,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 122,
+          "chunk_id": "472d7f68-804a-42b6-92c3-58f74f4bba0e",
+          "content_chars": 244,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 123,
+          "chunk_id": "6b3a9a57-1cf6-4934-b1e5-1e41b76dee85",
+          "content_chars": 351,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 124,
+          "chunk_id": "8a9f641c-dd0d-4385-bb9b-5646f4f8dee0",
+          "content_chars": 266,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 125,
+          "chunk_id": "40f906ce-e38d-4dd6-aec7-646eeb15cc50",
+          "content_chars": 369,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 126,
+          "chunk_id": "572ab934-ea6a-463d-98db-f88d6c2eaf8d",
+          "content_chars": 355,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 127,
+          "chunk_id": "c0b19ad2-81d2-4ff1-8900-3da2929580ba",
+          "content_chars": 371,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 128,
+          "chunk_id": "efd36afc-a02d-4b3b-adf4-b08d0a57d952",
+          "content_chars": 380,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 129,
+          "chunk_id": "b85b4f53-445a-4216-b0b4-b0e052d2e739",
+          "content_chars": 365,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 130,
+          "chunk_id": "8748cea8-9cc2-4fe1-83ab-d251be892354",
+          "content_chars": 330,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 131,
+          "chunk_id": "80aa4366-0df8-42ce-a9e9-8650a3d9ecca",
+          "content_chars": 326,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 132,
+          "chunk_id": "d2b1372f-5807-48e4-90b6-746c8d62a196",
+          "content_chars": 133,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 133,
+          "chunk_id": "79c65a1a-f5df-46fe-b405-6fdbfd12842d",
+          "content_chars": 338,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 134,
+          "chunk_id": "7807016d-4d02-4a67-863b-88dc5d69ec93",
+          "content_chars": 345,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 135,
+          "chunk_id": "28b753b4-31a2-42e5-bab2-6a3651109ddc",
+          "content_chars": 306,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 136,
+          "chunk_id": "945ed6bf-853b-46a8-8103-980fed862344",
+          "content_chars": 338,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 137,
+          "chunk_id": "25c093a5-f85d-43b0-83d0-9ca13c622284",
+          "content_chars": 348,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 138,
+          "chunk_id": "85f0a17a-27c1-4a13-a252-7a0f7918f1ce",
+          "content_chars": 113,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 139,
+          "chunk_id": "0ba4686c-c086-439d-ad87-95a3d45b0c7b",
+          "content_chars": 153,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 140,
+          "chunk_id": "0084260a-a632-404d-8538-85d1c2876551",
+          "content_chars": 425,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 141,
+          "chunk_id": "4bcfdb69-c4da-401c-bc40-27b31354dc88",
+          "content_chars": 294,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 142,
+          "chunk_id": "2eb49a0f-c8f5-48ec-9cde-9fc7ce8c8ffe",
+          "content_chars": 314,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 143,
+          "chunk_id": "c33b8ffc-609d-492a-816a-3e6515339d7d",
+          "content_chars": 337,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 144,
+          "chunk_id": "6fa3ff4a-1aa6-4254-8b35-a349253d88fe",
+          "content_chars": 368,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 145,
+          "chunk_id": "6c1d1613-d7a6-44e3-9553-239fabd4683c",
+          "content_chars": 277,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 146,
+          "chunk_id": "956f5764-c2c6-4b31-849d-9388087a9717",
+          "content_chars": 342,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 147,
+          "chunk_id": "943a758a-59e6-451c-9071-8a6b048f7983",
+          "content_chars": 190,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 148,
+          "chunk_id": "06d56b5d-8cab-4da0-b19c-c4b12357cb35",
+          "content_chars": 344,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 149,
+          "chunk_id": "b30f2e6c-489a-4282-9494-2150fa543ffd",
+          "content_chars": 331,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 150,
+          "chunk_id": "1dab3684-a7e7-497c-a61c-56a37232ab91",
+          "content_chars": 84,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 151,
+          "chunk_id": "5c9dc6c0-6903-43f4-a1f7-c926faeaccb5",
+          "content_chars": 39,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 152,
+          "chunk_id": "b4bcbbe2-ec13-4eea-8af6-bc215cad3c1e",
+          "content_chars": 39,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 153,
+          "chunk_id": "2214e9cd-b697-47ee-b0bd-af394b07d973",
+          "content_chars": 364,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 154,
+          "chunk_id": "67f27511-4848-41c1-8eb5-5bd64278a9d5",
+          "content_chars": 358,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 155,
+          "chunk_id": "f467e0e2-5c6d-4d96-ac2f-f838a0e52205",
+          "content_chars": 351,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 156,
+          "chunk_id": "b71dc22a-d537-4c1d-80a1-b6a916fba6f0",
+          "content_chars": 126,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 157,
+          "chunk_id": "f1e05512-8875-4b14-8213-483cee728453",
+          "content_chars": 338,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 158,
+          "chunk_id": "3d633f83-d19e-4f48-a1db-b0aae4ae4580",
+          "content_chars": 349,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 159,
+          "chunk_id": "326812d7-b250-4243-a749-9260d6874447",
+          "content_chars": 266,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 160,
+          "chunk_id": "b1dc85bd-8962-4531-9f85-cb30e839b782",
+          "content_chars": 354,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 161,
+          "chunk_id": "3af9161c-d354-4713-9ec3-4627586ce978",
+          "content_chars": 299,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 162,
+          "chunk_id": "d8ae3306-24db-47bd-a1ea-2d802092e9b1",
+          "content_chars": 360,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "半球摄像头侧出走线时如何整理和连接电源线、网线并做好绝缘处理？",
+            "半球摄像头侧出走线时橡胶塞和出线口应如何操作？",
+            "半球摄像头底座如何与安装贴纸孔位对齐并固定在墙面上？"
+          ]
+        },
+        {
+          "chunk_index": 163,
+          "chunk_id": "37a0b6d5-c280-4d06-b7d7-35b13f060c86",
+          "content_chars": 321,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "墙内走线安装半球摄像机时，底座如何与安装贴纸孔位对齐并固定？",
+            "半球摄像机的电源线和网线应如何穿过贴纸中心孔并做好绝缘处理？",
+            "半球摄像机安装后如何根据监控角度需求调整球芯角度并拧紧螺丝固定？"
+          ]
+        },
+        {
+          "chunk_index": 164,
+          "chunk_id": "b0103482-2097-434b-9708-b1530c2447b8",
+          "content_chars": 206,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "半球监控摄像头安装时如何根据监控角度需求调整球芯角度并固定？",
+            "半球监控摄像头安装完成后装饰环如何正确安装固定？",
+            "半球监控摄像头安装过程中球芯角度调整后螺丝应如何拧紧固定？"
+          ]
+        },
+        {
+          "chunk_index": 165,
+          "chunk_id": "ff9e1182-2ea4-48cc-9066-fbbd4548be0c",
+          "content_chars": 151,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "识别类监控摄像头应该如何安装？",
+            "分析类监控摄像头应该如何安装？",
+            "监控摄像头的装饰环如何固定安装？"
+          ]
+        },
+        {
+          "chunk_index": 166,
+          "chunk_id": "4288dd53-4ce2-4af8-aa11-68a7433d3cd9",
+          "content_chars": 471,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "多目网络摄像机具备哪些主要功能和特性？",
+            "多目网络摄像机支持哪些安装方式？",
+            "如何通过浏览器或客户端软件对多目网络摄像机进行远程视频浏览和参数设置？"
+          ]
+        },
+        {
+          "chunk_index": 167,
+          "chunk_id": "934ebce9-3851-4f96-bda3-10c222e9c61d",
+          "content_chars": 113,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "多目网络摄像机支持哪些远程视频浏览和参数配置方式？",
+            "多目网络摄像机具备哪些智能报警功能和存储方式？",
+            "多目网络摄像机可以采用哪些安装方式进行部署？"
+          ]
+        },
+        {
+          "chunk_index": 168,
+          "chunk_id": "325f7d10-5a11-4a55-9f8f-905929b138d8",
+          "content_chars": 374,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "I型摄像机的线缆包含哪些接口，各接口分别有什么作用？",
+            "I型摄像机和II型摄像机在镜头数量上有什么区别？",
+            "I型摄像机的电源接口规格是什么，连接时需要注意什么？"
+          ]
+        },
+        {
+          "chunk_index": 169,
+          "chunk_id": "1e8731e0-63f2-4772-81eb-404602e46a2a",
+          "content_chars": 162,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "I型摄像机线缆上的报警接口、音频接口和RS-485接口分别对应什么功能？",
+            "II型摄像机有几个镜头，外观上正面和背面如何区分？",
+            "I型和II型摄像机在镜头数量和外观上有哪些区别？"
+          ]
+        },
+        {
+          "chunk_index": 170,
+          "chunk_id": "dba61d4f-3d24-4fc6-becf-6384aa2d66a0",
+          "content_chars": 263,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "II型摄像机有几个镜头，外观结构是怎样的？",
+            "II型摄像机的线缆包含哪些接口，分别有什么作用？",
+            "II型摄像机的电源接口规格和接线要求是什么？"
+          ]
+        },
+        {
+          "chunk_index": 171,
+          "chunk_id": "14d7d2be-1ae6-42fd-a64a-f88b5be76fc1",
+          "content_chars": 202,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "II型摄像机的线缆包含哪些接口，各接口的作用是什么？",
+            "II型摄像机的电源接口应如何正确连接正负极？",
+            "II型摄像机的RS-485接口中D+和D-分别对应什么？"
+          ]
+        },
+        {
+          "chunk_index": 172,
+          "chunk_id": "a71803b7-14c4-4d60-93b7-07478c59c4d7",
+          "content_chars": 91,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "III 型摄像机有几个镜头？",
+            "III 型摄像机的外观结构是怎样的？",
+            "III 型摄像机正面和背面分别是什么样子？"
+          ]
+        },
+        {
+          "chunk_index": 173,
+          "chunk_id": "1f033757-72f0-4a59-b74e-ccf45312c8bc",
+          "content_chars": 344,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "III 型摄像机有哪些物理接口，各接口的标识和用途分别是什么？",
+            "III 型摄像机的网络接口采用什么标识，输出什么信号？",
+            "III 型摄像机的外观特征是什么，正面和背面的布局如何？"
+          ]
+        },
+        {
+          "chunk_index": 174,
+          "chunk_id": "13085899-2e08-46df-875b-d928f380ff7d",
+          "content_chars": 300,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "摄像机各接口的标识和功能分别是什么？",
+            "摄像机RS-485接口的D+和D-分别对应什么？",
+            "摄像机DC OUT电源输出接口的12V和G如何用于外置拾音器供电？"
+          ]
+        },
+        {
+          "chunk_index": 175,
+          "chunk_id": "bfc1752d-b504-44f3-892d-cc1bc32be714",
+          "content_chars": 226,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "I、II、III型摄像机LINK灯黄色常亮代表什么网络状态？",
+            "I、II、III型摄像机STATUS灯蓝色闪烁表示设备处于什么工作状态？",
+            "I、II、III型摄像机POWER灯不亮或STATUS灯蓝色常亮分别说明什么异常？"
+          ]
+        },
+        {
+          "chunk_index": 176,
+          "chunk_id": "7422bf83-d784-4cd7-bea4-331eb8338f4f",
+          "content_chars": 294,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何根据摄像机指示灯状态判断网络连接是否正常？",
+            "摄像机安装前需要确认哪些包装和墙面条件？",
+            "I型、II型、III型摄像机分别支持哪些安装方式？"
+          ]
+        },
+        {
+          "chunk_index": 177,
+          "chunk_id": "5e7fd0bd-c6d8-4221-a42e-eae3fe98f74c",
+          "content_chars": 353,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "I、II、III型摄像机墙面式安装的具体步骤是什么？",
+            "摄像机墙面安装时如何正确安装MicroSD卡？",
+            "摄像机墙面式安装前如何粘贴安装贴纸并确定开孔位置？"
+          ]
+        },
+        {
+          "chunk_index": 178,
+          "chunk_id": "9167372b-946c-4fdd-8df0-47016e7224b8",
+          "content_chars": 366,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "摄像机墙面安装时如何正确粘贴安装贴纸并进行开孔？",
+            "摄像机安装盘如何从摄像机底座拆卸并固定到墙面上？",
+            "安装盘和安装贴纸的“FRONT”标识需要保持什么方向？"
+          ]
+        },
+        {
+          "chunk_index": 179,
+          "chunk_id": "7708a3ab-0d4b-4e6c-9a8c-02d3e5d95ec6",
+          "content_chars": 327,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "摄像机安装时如何整理并连接电源线和网线？",
+            "摄像机滑轨槽对准安装盘滑轨后如何固定摄像机？",
+            "I型摄像机安装完成后如何通过两轴调节角度？"
+          ]
+        },
+        {
+          "chunk_index": 180,
+          "chunk_id": "ce544fd7-869a-4eda-a5b8-70e073e28d19",
+          "content_chars": 337,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "I型、II型和III型摄像机的两轴角度调节方法分别是什么？",
+            "III型摄像机安装时如何用L型内六角扳手调节角度？",
+            "不同型号摄像机的安装角度调节方式有何区别？"
+          ]
+        },
+        {
+          "chunk_index": 181,
+          "chunk_id": "444398ae-e06a-457f-b1c2-815d461b4fa3",
+          "content_chars": 137,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "III型摄像机支持几轴调节？",
+            "III型摄像机安装时如何调整角度？",
+            "III型摄像机角度调整需要使用什么工具？"
+          ]
+        },
+        {
+          "chunk_index": 182,
+          "chunk_id": "703d292b-e5f0-4874-a1f6-a0668bb77753",
+          "content_chars": 328,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "III型摄像机如何通过L型内六角扳手进行两轴角度调节和安装？",
+            "III型摄像机安装时如何旋松螺钉调整角度并锁紧完成固定？",
+            "III型摄像机支持哪两轴调节，安装角度调整的具体步骤是什么？"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "第一章 物防和技防建设2.docx",
+      "chunks": [
+        {
+          "chunk_index": 0,
+          "chunk_id": "27b7bed8-3ff4-4225-9316-4485210aa1c9",
+          "content_chars": 343,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "DVR录像机是什么？主要功能有哪些？",
+            "NVR是什么？主要完成哪些功能？",
+            "DVR与NVR有什么区别？"
+          ]
+        },
+        {
+          "chunk_index": 1,
+          "chunk_id": "35656cf4-0b09-431d-b18a-738fcc1e7cb7",
+          "content_chars": 369,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "录像机安装对环境有哪些要求？",
+            "录像机应如何正确安装和固定？",
+            "监控硬盘安装有哪些规范和注意事项？"
+          ]
+        },
+        {
+          "chunk_index": 2,
+          "chunk_id": "676358f7-c96e-49f5-8438-029a0facd622",
+          "content_chars": 366,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控录像机硬盘安装时有哪些固定要求和注意事项？",
+            "监控硬盘选型中普通硬盘、监控级硬盘和企业级硬盘有什么区别？",
+            "监控设备24小时运行时应如何保证供电稳定？"
+          ]
+        },
+        {
+          "chunk_index": 3,
+          "chunk_id": "6d2094d5-508a-4b4e-bb65-d7093b9f4717",
+          "content_chars": 169,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "监控设备24小时运行时应如何保证供电稳定，是否推荐使用UPS？",
+            "监控系统使用RAID阵列时应选用哪种类型的硬盘？",
+            "监控设备的接地及防雷措施有哪些要求？"
+          ]
+        },
+        {
+          "chunk_index": 4,
+          "chunk_id": "9783555c-4ed2-46e0-a265-b9ad055be78f",
+          "content_chars": 332,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "9016SC视频压缩录像机的硬件接线步骤是什么？",
+            "如何给9016SC压缩主机的X86板配置固定IP地址？",
+            "9016SC录像机X86板的默认Windows登录账号和密码是什么？"
+          ]
+        },
+        {
+          "chunk_index": 5,
+          "chunk_id": "52c918e1-10ad-4398-a0c9-8081e2ce727c",
+          "content_chars": 353,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "视频压缩录像机X86板的dac组件需要手动配置吗？开机后Python和java执行文件被关闭了怎么办？",
+            "如何开启视频压缩录像机X86板的远程桌面连接？",
+            "视频压缩录像机X86板如何关闭Windows Defender防火墙？"
+          ]
+        },
+        {
+          "chunk_index": 6,
+          "chunk_id": "17498090-67f1-4d6d-a45f-31c4b074862c",
+          "content_chars": 344,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何通过SADP激活压缩板并配置设备IP？",
+            "压缩板与X86板的IP地址应该如何配置才能正常通信？",
+            "如何在X86系统配置界面中开启远程桌面和远程协助功能？"
+          ]
+        },
+        {
+          "chunk_index": 7,
+          "chunk_id": "87836724-6a43-4403-ae69-44877b149e9b",
+          "content_chars": 83,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "压缩板的其他配置由什么平台完成？",
+            "压缩效果通过什么客户端进行展示？",
+            "压缩板完成组件IP配置后还需要进行哪些配置？"
+          ]
+        },
+        {
+          "chunk_index": 8,
+          "chunk_id": "82b49e75-0241-405b-8ea1-aea4fadc11f1",
+          "content_chars": 56,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "行为分析录像机如何安装？",
+            "服务器如何安装？",
+            "行为分析录像机安装可以参考哪种录像机的安装方法？"
+          ]
+        },
+        {
+          "chunk_index": 9,
+          "chunk_id": "384306e1-3bd7-4610-bd03-4eea6b852efb",
+          "content_chars": 340,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何安全使用和安装服务器以避免电击和火灾危险？",
+            "对服务器内部进行操作时应遵守哪些安全准则？",
+            "安装服务器时如何正确连接电源线和信号电缆以确保安全？"
+          ]
+        },
+        {
+          "chunk_index": 10,
+          "chunk_id": "7b0c287b-c746-4a17-acde-73c899045774",
+          "content_chars": 202,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "对服务器内部进行操作时，应遵守哪些个人防护和着装安全准则？",
+            "在服务器内部操作前，如何避免首饰和衣物物品掉入服务器？",
+            "服务器内部操作时，如何防止金属物品意外掉入设备内部？"
+          ]
+        },
+        {
+          "chunk_index": 11,
+          "chunk_id": "c67a56ae-7a13-4a36-a5c6-cd1ead4cb4b5",
+          "content_chars": 264,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "安装多台服务器时，如何平衡交流电源分支电路之间的服务器电源负荷？",
+            "服务器电源负荷不得超过分支电路交流电流额定值的多少百分比？",
+            "为什么不能使用普通电源接线板来连接服务器？"
+          ]
+        },
+        {
+          "chunk_index": 12,
+          "chunk_id": "48a93cf7-933e-41d5-93e1-559bc79f82cb",
+          "content_chars": 343,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何正确进行服务器安装和取放部件时的静电防护？",
+            "静电敏感部件在运输、存储和安装过程中应如何包装和操作以避免静电损坏？",
+            "在寒冷天气或低湿度环境中操作设备时，应采取哪些防静电接地措施？"
+          ]
+        },
+        {
+          "chunk_index": 13,
+          "chunk_id": "f22b1055-04fc-4eac-9084-7e09b72b6d11",
+          "content_chars": 195,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何正确使用防静电腕带进行接地以保护静电敏感元件？",
+            "在立式工作区操作静电敏感设备时应使用哪些防静电装备？",
+            "操作静电敏感元件时现场维修工具和工具垫应如何选择？"
+          ]
+        },
+        {
+          "chunk_index": 14,
+          "chunk_id": "a9a0cdf6-f765-4cb7-9e30-093ea13b5a1b",
+          "content_chars": 352,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "产品使用时对工作空间尺寸有什么要求？",
+            "产品的工作温度和存储温度范围分别是多少？",
+            "产品在工作和运输存储时对湿度有什么要求？"
+          ]
+        },
+        {
+          "chunk_index": 15,
+          "chunk_id": "63f04322-da08-45d3-ae8c-4688aa1bde0e",
+          "content_chars": 329,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "服务器前面板电源按键短按和长按分别有什么作用？",
+            "服务器前面板包含哪些按键和指示灯组件？",
+            "服务器前面板各按键的功能说明在哪里可以查看？"
+          ]
+        },
+        {
+          "chunk_index": 16,
+          "chunk_id": "5fde9a7f-1f87-4ea5-bb2e-550ddfe426f5",
+          "content_chars": 335,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "服务器前面板的ID按键有什么功能，短按和长按分别起什么作用？",
+            "服务器前面板的健康状态指示灯亮起或熄灭分别代表什么状态？",
+            "服务器前面板的NIC1/2指示灯支持哪些显示功能？"
+          ]
+        },
+        {
+          "chunk_index": 17,
+          "chunk_id": "fb60816b-05dd-4a55-ae7d-66efccbf96d0",
+          "content_chars": 325,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "硬盘背板上的Active指示灯和Locate/ERR指示灯分别是什么颜色，各自代表什么含义？",
+            "如何通过硬盘的Active指示灯和Locate/ERR指示灯状态判断硬盘工作是否正常？",
+            "SAS/SATA硬盘的Active指示灯与Locate/ERR指示灯组合状态分别对应哪些硬盘工作状态？"
+          ]
+        },
+        {
+          "chunk_index": 18,
+          "chunk_id": "81613059-4282-4731-8121-70bba56e14bf",
+          "content_chars": 250,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "SAS/SATA硬盘的Active和Locate/ERR指示灯各状态分别代表什么含义？",
+            "如何通过硬盘指示灯判断硬盘是否在位、正常工作或发生故障？",
+            "硬盘RAID组重构或即将故障时，指示灯会呈现怎样的状态组合？"
+          ]
+        },
+        {
+          "chunk_index": 19,
+          "chunk_id": "556f5c95-0a0a-4bce-90b3-259ff5f6b32c",
+          "content_chars": 274,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "服务器安装前如何检查外包装是否损坏并处理异常情况？",
+            "服务器安装前应检查哪些安装环境条件？",
+            "服务器开箱后如何确认随机部件清单是否完整？"
+          ]
+        },
+        {
+          "chunk_index": 20,
+          "chunk_id": "4889552b-5502-46e7-8e8e-f07808f811f1",
+          "content_chars": 350,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "服务器安装前如何检查外包装和随机部件是否完整？",
+            "服务器放置地点需要满足哪些安装环境要求？",
+            "如何拆卸服务器机箱盖和导风罩？"
+          ]
+        },
+        {
+          "chunk_index": 21,
+          "chunk_id": "280a3dfd-f13e-4057-9db7-e2a361db7e01",
+          "content_chars": 382,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何按照步骤正确安装服务器CPU？",
+            "安装CPU时如何打开和锁紧轨道架？",
+            "CPU安装过程中防尘盖应如何取出和放回？"
+          ]
+        },
+        {
+          "chunk_index": 22,
+          "chunk_id": "b868401b-fa37-4cc9-8417-91484d4dd69c",
+          "content_chars": 167,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何将CPU正确安装到轨道架导轨并锁紧螺丝？",
+            "安装CPU时如何打开立架并取出防尘盖？",
+            "CPU安装完成后如何确认CPU底部与导轨框架锁定？"
+          ]
+        },
+        {
+          "chunk_index": 23,
+          "chunk_id": "0dbb7c16-617c-4872-ad68-2d0e2cc88e02",
+          "content_chars": 238,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何正确安装CPU散热器？具体步骤是什么？",
+            "安装CPU散热片时螺钉应该怎样拧紧？",
+            "CPU散热器安装前需要确认什么？"
+          ]
+        },
+        {
+          "chunk_index": 24,
+          "chunk_id": "fd26ab71-a786-4093-9a1d-5053421d01d8",
+          "content_chars": 25,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何拆装服务器内存？",
+            "安装散热器时如何正确固定CPU散热片？",
+            "CPU散热器拆装需要遵循哪些步骤？"
+          ]
+        },
+        {
+          "chunk_index": 25,
+          "chunk_id": "3923cad8-4b68-49aa-8fd9-afd614c78483",
+          "content_chars": 177,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "单CPU服务器安装内存时DIMM插槽的安装规则是什么？",
+            "单CPU配置下内存条应该安装在哪些DIMM插槽位置？",
+            "服务器单CPU内存安装的DIMM编号规则表包含哪些内容？"
+          ]
+        },
+        {
+          "chunk_index": 26,
+          "chunk_id": "9d22ed53-9e9a-4164-ae26-8238946259d5",
+          "content_chars": 211,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMA0 内存条在单CPU配置下支持安装在哪些 DIMM 插槽？",
+            "单CPU服务器安装内存时，CPU0_DIMMA0 的 DIMM 插槽安装规则是什么？",
+            "如何根据 DIMM Number 表格确定 CPU0_DIMMA0 内存的插槽兼容范围？"
+          ]
+        },
+        {
+          "chunk_index": 27,
+          "chunk_id": "0756bfa3-1bd1-4d8c-bd5d-1588b9298188",
+          "content_chars": 203,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMA1 内存插槽支持哪些 DIMM 数量配置？",
+            "CPU0_DIMMA1 在 DIMM 数量为 1 到 8 时是否支持安装内存？",
+            "CPU0_DIMMA1 与 CPU0_DIMMA0、CPU0_DIMMB0 的内存插槽支持范围有何区别？"
+          ]
+        },
+        {
+          "chunk_index": 28,
+          "chunk_id": "38e6f8c9-e6dd-4b5b-80f1-b967bd1366ae",
+          "content_chars": 210,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMB0 在不同 DIMM 数量配置下的支持情况是什么？",
+            "CPU0_DIMMB0 内存插槽在哪些 DIMM 数量下可以正常使用？",
+            "服务器配置 CPU0_DIMMB0 内存时，支持哪些 DIMM 数量规格？"
+          ]
+        },
+        {
+          "chunk_index": 29,
+          "chunk_id": "34bb046d-f5e0-416e-97d8-7ea45ab1c4eb",
+          "content_chars": 202,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMB1 插槽在安装 1 到 10 根 DIMM 时是否支持内存配置？",
+            "CPU0_DIMMB1 插槽最少需要安装多少根 DIMM 才能正常使用？",
+            "CPU0_DIMMB1 内存插槽支持哪些 DIMM 数量配置？"
+          ]
+        },
+        {
+          "chunk_index": 30,
+          "chunk_id": "d2d77d2c-369b-4c6e-9c16-e9b7ed55b9ee",
+          "content_chars": 209,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMC0 插槽在不同 DIMM 数量配置下支持哪些容量？",
+            "服务器内存配置中 CPU0_DIMMC0 通道在安装 1 至 16 条 DIMM 时分别是否可用？",
+            "如何根据 DIMM 数量确定 CPU0_DIMMC0 插槽是否应安装内存条？"
+          ]
+        },
+        {
+          "chunk_index": 31,
+          "chunk_id": "16348a38-e13e-4163-99d4-b8769d02a310",
+          "content_chars": 201,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMC1内存插槽支持哪些DIMM数量配置？",
+            "CPU0_DIMMC1插槽在安装8条或10条DIMM时是否可用？",
+            "CPU0_DIMMC1内存插槽的DIMM安装数量限制是什么？"
+          ]
+        },
+        {
+          "chunk_index": 32,
+          "chunk_id": "44189d57-756b-4baf-aada-538aecf66307",
+          "content_chars": 208,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMD0内存插槽在哪些DIMM编号位置支持安装？",
+            "CPU0_DIMMD0内存插槽的DIMM编号支持范围是多少？",
+            "CPU0_DIMMD0内存插槽从第几个DIMM编号开始支持安装？"
+          ]
+        },
+        {
+          "chunk_index": 33,
+          "chunk_id": "dd3f6e04-af7e-48b3-a0d1-172dbbf2a927",
+          "content_chars": 201,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMD1内存插槽在不同DIMM数量配置下支持哪些安装位置？",
+            "服务器内存配置中CPU0_DIMMD1插槽的DIMM安装数量要求是什么？",
+            "CPU0_DIMMD1在DIMM数量为10、12、16时分别对应哪些插槽编号？"
+          ]
+        },
+        {
+          "chunk_index": 34,
+          "chunk_id": "19aa5552-4325-4946-95ea-fdbbd78c3b58",
+          "content_chars": 207,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMME0 内存插槽支持哪些 DIMM 数量配置？",
+            "CPU0_DIMME0 插槽在安装不同数量内存条时分别对应哪些插槽位置？",
+            "如何根据 DIMM 数量确定 CPU0_DIMME0 内存插槽的安装方式？"
+          ]
+        },
+        {
+          "chunk_index": 35,
+          "chunk_id": "8ad00e39-6996-4ea7-969f-46e673a9edd6",
+          "content_chars": 200,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMME1 内存插槽在哪些 DIMM 数量配置下可以安装内存条？",
+            "CPU0_DIMME1 插槽的内存安装规则是什么？",
+            "服务器 CPU0_DIMME1 插槽支持哪些 DIMM 数量配置？"
+          ]
+        },
+        {
+          "chunk_index": 36,
+          "chunk_id": "1edc1a8b-8847-4858-95f3-efba9001a922",
+          "content_chars": 206,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMF0内存插槽支持哪些DIMM编号位置？",
+            "CPU0_DIMMF0在DIMM编号6到16的插槽配置情况是什么？",
+            "如何根据DIMM编号表确定CPU0_DIMMF0的内存插槽安装位置？"
+          ]
+        },
+        {
+          "chunk_index": 37,
+          "chunk_id": "de00cef6-26cd-4608-99b6-62955d9960a9",
+          "content_chars": 200,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMF1 内存插槽在哪些位置可以安装内存条？",
+            "CPU0_DIMMF1 内存配置表显示哪些 DIMM 插槽被占用？",
+            "服务器 CPU0_DIMMF1 通道的内存插槽安装位置如何确定？"
+          ]
+        },
+        {
+          "chunk_index": 38,
+          "chunk_id": "4b8d4e1b-a44a-4c70-8d2d-5f487bb62d88",
+          "content_chars": 205,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMG0内存插槽支持哪些DIMM编号配置？",
+            "CPU0_DIMMG0的内存插槽在DIMM编号1到16中如何分布？",
+            "CPU0_DIMMG0与CPU0_DIMMF1、CPU0_DIMMG1的内存插槽配置有何区别？"
+          ]
+        },
+        {
+          "chunk_index": 39,
+          "chunk_id": "c22f3c85-83d5-4f1b-9113-3d09ebd63801",
+          "content_chars": 200,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMG1 插槽在哪些 DIMM 编号位置支持内存安装？",
+            "CPU0_DIMMG1 内存插槽的 DIMM 编号兼容性配置是什么？",
+            "服务器 CPU0_DIMMG1 通道应安装哪个编号的 DIMM 内存条？"
+          ]
+        },
+        {
+          "chunk_index": 40,
+          "chunk_id": "4f5ed2a9-a6eb-4556-9c20-f1cdd340f244",
+          "content_chars": 204,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMH0内存插槽支持哪些DIMM编号安装内存？",
+            "CPU0_DIMMH0内存条安装时需要注意哪些操作步骤？",
+            "如何正确安装CPU0_DIMMH0内存插槽的内存条？"
+          ]
+        },
+        {
+          "chunk_index": 41,
+          "chunk_id": "4afd3073-7690-4fb9-a9fa-1ac3e889cb28",
+          "content_chars": 327,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "CPU0_DIMMH1内存槽应安装在哪一个DIMM编号位置？",
+            "内存条安装时如何对准内存插槽并确认安装到位？",
+            "内存插槽两侧扳手在安装内存时如何操作？"
+          ]
+        },
+        {
+          "chunk_index": 42,
+          "chunk_id": "c75eb324-6ee0-49e5-aac0-4d8b5f18a637",
+          "content_chars": 156,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何正确将内存条安装到内存插槽中？",
+            "安装内存条时如何对准内存条豁口与内存插槽？",
+            "内存条按压安装到内存插槽后如何确认安装到位？"
+          ]
+        },
+        {
+          "chunk_index": 43,
+          "chunk_id": "2311a7b3-6e2d-4714-ac36-e08be5c94a03",
+          "content_chars": 305,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 44,
+          "chunk_id": "168b592b-04d1-4e2a-bd52-3a92b5d60ab6",
+          "content_chars": 317,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 45,
+          "chunk_id": "b4026055-6bdf-4a60-97ad-43440e810ee9",
+          "content_chars": 351,
+          "status": "not_generated",
+          "reason": "upstream HTTP 503 / business code 5003 rate limit; worker did not retry",
+          "questions": []
+        },
+        {
+          "chunk_index": 46,
+          "chunk_id": "67959af5-c671-4d03-aa6f-219eccfde412",
+          "content_chars": 353,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何正确安装服务器机箱风扇并连接主板电源线？",
+            "服务器风扇拆卸时应该朝哪个方向拉出？",
+            "服务器导轨内轨的拆卸步骤和自锁解锁方法是什么？"
+          ]
+        },
+        {
+          "chunk_index": 47,
+          "chunk_id": "17a787ad-18d6-4d8c-8f8d-e06dd8e1e18c",
+          "content_chars": 310,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何拆卸导轨内轨？",
+            "如何将内轨安装到机箱侧壁？",
+            "内轨安装时葫芦孔与T形钉如何配合固定？"
+          ]
+        },
+        {
+          "chunk_index": 48,
+          "chunk_id": "e85071e4-7236-404e-90d9-af3349529492",
+          "content_chars": 251,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何根据机架前后立柱的距离调节外轨长度并安装外轨到机架？",
+            "安装外轨到机架时，前后支架的卡位螺钉应卡入机柜立柱的什么位置？",
+            "机柜外导轨安装时如何通过滑动后支架适配不同深度的机架立柱？"
+          ]
+        },
+        {
+          "chunk_index": 49,
+          "chunk_id": "38e4e329-6e64-4680-8b2f-cbc394b11029",
+          "content_chars": 227,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何将安装好内轨的机器推入外轨并确认锁片卡住？",
+            "安装机箱到机架时机器应沿外轨哪个方向推入？",
+            "机器安装到外轨时锁片卡住代表什么状态？"
+          ]
+        },
+        {
+          "chunk_index": 50,
+          "chunk_id": "bf18e88a-359b-4767-aa52-7399051c1971",
+          "content_chars": 303,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何将安装好内轨的机箱推入机架外轨并锁定到位？",
+            "机箱装入机架后如何按压内轨锁扣将滑轨推至关闭位置？",
+            "机箱锁定后如何用M5X20螺钉将机箱固定在机架上？"
+          ]
+        },
+        {
+          "chunk_index": 51,
+          "chunk_id": "b2498581-b27b-408d-8036-0ec1e26d3764",
+          "content_chars": 366,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何正确连接服务器的键盘、鼠标、显示器、网络线和电源线？",
+            "服务器通过电源按键上电需要满足什么前提条件，具体操作步骤是什么？",
+            "连接服务器电源线时对电源输入和接口有什么要求？"
+          ]
+        },
+        {
+          "chunk_index": 52,
+          "chunk_id": "6aafe799-d92e-4a59-abc6-6f96fe110a70",
+          "content_chars": 208,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "服务器如何通过电源按键上电？",
+            "服务器如何通过电源按键下电？",
+            "服务器下电前需要满足哪些前提条件？"
+          ]
+        },
+        {
+          "chunk_index": 53,
+          "chunk_id": "db07d2f4-fb1b-40f8-8f35-89334f4a9ece",
+          "content_chars": 373,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何将停车场设备添加至平台？",
+            "停车场设备首次使用时的配置操作顺序是什么？",
+            "如何在平台中新建停车库并关联终端设备？"
+          ]
+        },
+        {
+          "chunk_index": 54,
+          "chunk_id": "313b8365-3684-4a5a-9e10-1f8e9d5bf9ad",
+          "content_chars": 367,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "停车场管理系统中如何将停车库关联终端设备？",
+            "停车场出入口配置时如何添加车道并关联抓拍机设备？",
+            "如何将固定车辆录入停车场管理系统的车卡管理中？"
+          ]
+        },
+        {
+          "chunk_index": 55,
+          "chunk_id": "4ab1d68b-08cb-4293-b863-9faeac9688b8",
+          "content_chars": 152,
+          "status": "generated",
+          "reason": null,
+          "questions": [
+            "如何在停车场管理系统中添加固定车辆？",
+            "固定车辆录入系统的操作入口在哪里？",
+            "停车场车卡管理功能如何录入固定车辆信息？"
+          ]
+        }
+      ]
+    }
+  ]
+}

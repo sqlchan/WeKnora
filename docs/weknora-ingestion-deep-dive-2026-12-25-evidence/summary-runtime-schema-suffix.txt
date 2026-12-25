@@ -1,0 +1,2 @@
+
+Use this JSON schema: {"type":"object","properties":{"summary":{"type":"string"},"gist":{"type":"string"},"topics":{"type":["null","array"],"items":{"type":"string"}},"doc_type":{"type":"string"},"typical_question":{"type":"string"}},"required":["summary","gist","topics","doc_type","typical_question"],"additionalProperties":false}

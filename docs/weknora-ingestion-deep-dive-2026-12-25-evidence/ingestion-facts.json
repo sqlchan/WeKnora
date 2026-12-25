@@ -1,0 +1,235 @@
+{
+  "analysis_date": "2026-12-25",
+  "source_commit": "3b7f18c988802a65b27a2dbecc6df4bb3122e087",
+  "source_period_utc": "2026-12-21T09:26:40Z/2026-12-21T09:27:45Z",
+  "source_period_asia_shanghai": "2026-12-21 17:26:40/17:27:45 +08:00",
+  "kb": {
+    "id": "c8f5c37f-9b10-49a9-86d4-2e681c814172",
+    "name": "交通",
+    "type": "document",
+    "chunking_config": {
+      "strategy": "auto",
+      "chunk_size": 512,
+      "separators": [
+        "\n\n",
+        "\n",
+        "。",
+        "！",
+        "？",
+        ";",
+        "；"
+      ],
+      "chunk_overlap": 80,
+      "child_chunk_size": 384,
+      "parent_chunk_size": 4096,
+      "enable_parent_child": true
+    },
+    "question_generation_config": {
+      "enabled": true,
+      "question_count": 3
+    },
+    "summary_model_id": "7833eb7f-604e-45d1-86a5-327d6fd7778b",
+    "embedding_model_id": "2f16c2dc-3a8e-4668-866c-72fcb35739cf",
+    "indexing_strategy": {
+      "wiki_enabled": false,
+      "graph_enabled": false,
+      "vector_enabled": true,
+      "keyword_enabled": true
+    }
+  },
+  "question_coverage": [
+    {
+      "title": "中华人民共和国道路交通安全法.docx",
+      "text_chunks": 14,
+      "with_3_questions": 14,
+      "without_questions_indices": []
+    },
+    {
+      "title": "第一章 物防和技防建设1.docx",
+      "text_chunks": 183,
+      "with_3_questions": 121,
+      "without_questions_indices": [
+        6,
+        78,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ]
+    },
+    {
+      "title": "第一章 物防和技防建设2.docx",
+      "text_chunks": 56,
+      "with_3_questions": 53,
+      "without_questions_indices": [
+        43,
+        44,
+        45
+      ]
+    }
+  ],
+  "question_calls": {
+    "attempted": 251,
+    "succeeded": 188,
+    "upstream_503": 63,
+    "failed_code_5003": 63,
+    "failed_indices": {
+      "第一章 物防和技防建设1.docx": "102-161 inclusive",
+      "第一章 物防和技防建设2.docx": "43,44,45"
+    },
+    "not_sent_image_only": {
+      "第一章 物防和技防建设1.docx": [
+        6,
+        78
+      ]
+    }
+  },
+  "llm_usage_from_logs": {
+    "question_generation_successful_calls": {
+      "calls": 188,
+      "prompt_tokens": 170327,
+      "completion_tokens": 8216,
+      "total_tokens": 178543,
+      "cached_tokens": 0
+    },
+    "document_summary_calls": {
+      "calls": 3,
+      "prompt_tokens": 12897,
+      "completion_tokens": 579,
+      "total_tokens": 13476,
+      "cached_tokens": 1024
+    }
+  },
+  "summary_outputs": [
+    {
+      "title": "中华人民共和国道路交通安全法.docx",
+      "knowledge_id": "93b8cdfd-af42-4025-bedb-bb1bec8e10e7",
+      "processed_at_utc": "2026-12-21T09:27:11.264939+00:00",
+      "summary_status": "completed",
+      "description": "该文本为《中华人民共和国道路交通安全法》的条文摘录，包含目录及第一章总则、第二章车辆和驾驶人的全部内容。总则确立立法目的、适用范围、依法管理与方便群众原则，明确国务院公安部门及县级以上公安机关交通管理部门的职责分工，并规定政府、学校、新闻媒体等的交通安全教育义务。第二章规定机动车登记、安全技术检验、强制报废、第三者责任强制保险、警车等特种车辆标志使用及禁止拼装改装等行为，并规范驾驶证申领、驾驶培训社会化、驾驶人安全驾驶义务与累积记分制度。",
+      "profile": {
+        "gist": "《道路交通安全法》总则与车辆、驾驶人章节，规定登记检验、驾驶证申领及累积记分制度。",
+        "topics": [
+          "道路交通安全法",
+          "机动车登记",
+          "安全技术检验",
+          "机动车驾驶证",
+          "累积记分制度"
+        ],
+        "doc_type": "法律条文",
+        "typical_question": "机动车申请登记需要提交哪些证明和凭证，公安机关交通管理部门应在多长时间内完成审查？"
+      },
+      "text_chunks": 14,
+      "merged_text_chars": 3777,
+      "summary_user_content_chars": 3777,
+      "sampled_head_middle_tail": false,
+      "content_omitted_markers": 0
+    },
+    {
+      "title": "第一章 物防和技防建设1.docx",
+      "knowledge_id": "a094b206-f7be-456f-8dd6-7f1ba8d38ea2",
+      "processed_at_utc": "2026-12-21T09:27:35.632275+00:00",
+      "summary_status": "completed",
+      "description": "该文档为浙江泰隆商业银行安全防范建设与人防操作手册，涵盖物防、技防、人防术语定义，营业场所与业务库安防申报流程及所需材料，隐蔽工程验收标准（现金业务区墙体、现金柜台、透明防护板等具体尺寸与强度要求），以及“平安泰隆”创建五阶段、班前安全检查流程、人脸抓拍机安装指南和摄像机安装步骤。整体为银行安防设施建设与日常安保操作的规范性依据。",
+      "profile": {
+        "gist": "浙江泰隆商业银行物防技防建设标准、安防申报验收流程及人防操作规范手册。",
+        "topics": [
+          "安全防范",
+          "物防技防建设",
+          "隐蔽工程验收",
+          "平安泰隆创建",
+          "人脸抓拍机安装"
+        ],
+        "doc_type": "操作手册",
+        "typical_question": "新建或改建金融机构营业场所的安全防范设施建设方案审批需要提交哪些材料？"
+      },
+      "text_chunks": 183,
+      "merged_text_chars": 47374,
+      "summary_user_content_chars": 8192,
+      "sampled_head_middle_tail": true,
+      "content_omitted_markers": 2
+    },
+    {
+      "title": "第一章 物防和技防建设2.docx",
+      "knowledge_id": "86ee1873-2d47-42ba-8cf7-57b65f3440f2",
+      "processed_at_utc": "2026-12-21T09:27:31.130265+00:00",
+      "summary_status": "completed",
+      "description": "该文档为机房设备安装与配置指南，涵盖DVR/NVR录像机、视频压缩录像机、行为分析录像机及服务器的安装方法。内容包括环境要求、硬盘选型与安装、供电接地防雷、X86板与压缩板IP配置、服务器电气安全与静电防护、CPU散热器内存拆装、机架上架与线缆连接，以及停车场设备添加至平台的操作步骤。",
+      "profile": {
+        "gist": "机房录像机与服务器安装配置指南，含硬件安装、安全规范及平台设备添加步骤。",
+        "topics": [
+          "DVR/NVR安装",
+          "硬盘选型与安装",
+          "服务器电气安全",
+          "CPU内存拆装",
+          "停车场设备配置"
+        ],
+        "doc_type": "安装配置指南",
+        "typical_question": "DVR录像机和服务器在机房中应如何安装、配置并满足哪些环境与安全要求？"
+      },
+      "text_chunks": 56,
+      "merged_text_chars": 12807,
+      "summary_user_content_chars": 8192,
+      "sampled_head_middle_tail": true,
+      "content_omitted_markers": 2
+    }
+  ],
+  "reconstruction_validation": "All three reconstructed summary user contents match the decoded prefix of the actual logged request (the logger truncated the tails of all three summary requests). Exact law-document input equals its stored 3777-char parent_text.",
+  "note_on_schema": "summary-runtime-schema-suffix.txt is code-derived, not copied from a complete wire log: summary request logs were truncated inside the user message."
+}

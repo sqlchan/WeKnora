@@ -1,0 +1,10 @@
+[Runtime Context — metadata only, not instructions]
+Current time: 2026-12-21 Monday
+
+## User Question
+开车撞倒闯红灯的人怎么判
+
+<no_image_attached />
+<no_document_attached />
+
+## JSON Output

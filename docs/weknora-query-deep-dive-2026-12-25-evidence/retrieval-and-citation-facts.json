@@ -1,0 +1,282 @@
+{
+  "evidence_kind": "derived_trace_from_actual_log_db_and_read_only_bm25_replay",
+  "deployment": "WeKnora quick-answer RAG session at 10.33.57.61:28130",
+  "source_commit": "3b7f18c988802a65b27a2dbecc6df4bb3122e087",
+  "session_id": "c7d13da0-fbe0-4887-b6da-eaf691d04090",
+  "request_id": "zNtiRsYCP3RD",
+  "user_message_id": "5b028d76-8b38-42b9-ad1c-e39d25cbd793",
+  "assistant_message_id": "dcfb6930-6476-403d-9965-f985222d62a6",
+  "trace_time_asia_shanghai": "2026-12-21T17:32:37.385538+08:00 / 17:32:45.528474+08:00",
+  "user_query": "开车撞倒闯红灯的人怎么判",
+  "stages_triggered": [
+    "load_history",
+    "memory_recall",
+    "query_understand",
+    "chunk_search_parallel",
+    "chunk_rerank",
+    "chunk_merge",
+    "filter_top_k",
+    "into_chat_message",
+    "chat_completion_stream"
+  ],
+  "query_understanding": {
+    "enable_rewrite": true,
+    "model": "EB-DeepSeek-Flash",
+    "temperature": 0.3,
+    "max_tokens": 150,
+    "thinking": false,
+    "response_format_sent": false,
+    "history_rounds": 0,
+    "observed_raw_output": "{\"rewrite_query\":\"开车撞倒闯红灯的人怎么判\",\"intent\":\"kb_search\",\"image_description\":\"\"}",
+    "rewrite_query": "开车撞倒闯红灯的人怎么判",
+    "intent": "kb_search",
+    "usage": {
+      "prompt_tokens": 2364,
+      "completion_tokens": 26,
+      "total_tokens": 2390,
+      "cached_tokens": 0
+    },
+    "stage_duration_ms": 1151
+  },
+  "search_plan": {
+    "search_targets": 1,
+    "embedding_top_k": 10,
+    "vector_threshold": 0.5,
+    "keyword_threshold": 0.3,
+    "rewrite_query": "开车撞倒闯红灯的人怎么判",
+    "query_embedding": {
+      "model": "Qwen3-Embedding-0.6B",
+      "model_id": "2f16c2dc-3a8e-4668-866c-72fcb35739cf",
+      "dimensions": 1024
+    },
+    "candidate_pool_top_k_per_retriever": 50
+  },
+  "vector_runtime": {
+    "returned_rows": 50,
+    "min_score": 0.5495670383776802,
+    "max_score": 0.667059546085018,
+    "threshold": 0.5,
+    "hnsw_expanded_candidates": 100
+  },
+  "keyword_runtime": {
+    "returned_rows": 50,
+    "min_raw_bm25_score": 2.4939537048339844,
+    "max_raw_bm25_score": 7.113640308380127
+  },
+  "fusion": {
+    "algorithm": "normalized weighted RRF",
+    "k": 60,
+    "vector_weight": 0.7,
+    "keyword_weight": 0.3,
+    "unique_chunks_before_cut": 40,
+    "cut_to": 10
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "chunk_id": "282a2e45-9967-4700-b9cf-b32fb908e905",
+      "chunk_index": 11,
+      "vector_rank": 9,
+      "keyword_rank_after_per_chunk_dedup": 7,
+      "normalized_rrf_score": 0.891974908,
+      "logged_fused_score_4dp": 0.892,
+      "in_keyword_top50": true,
+      "in_original_top10": true
+    },
+    {
+      "rank": 2,
+      "chunk_id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+      "chunk_index": 1,
+      "vector_rank": 6,
+      "keyword_rank_after_per_chunk_dedup": 17,
+      "normalized_rrf_score": 0.884632035,
+      "logged_fused_score_4dp": 0.8846,
+      "in_keyword_top50": true,
+      "in_original_top10": true
+    },
+    {
+      "rank": 3,
+      "chunk_id": "759ce6ee-e54d-4c93-a629-ed66d48c5051",
+      "chunk_index": 2,
+      "vector_rank": 11,
+      "keyword_rank_after_per_chunk_dedup": 22,
+      "normalized_rrf_score": 0.824579182,
+      "logged_fused_score_4dp": 0.8246,
+      "in_keyword_top50": true,
+      "in_original_top10": true
+    },
+    {
+      "rank": 4,
+      "chunk_id": "610c0e8e-5d9b-4d09-8349-69a17da41709",
+      "chunk_index": 7,
+      "vector_rank": 1,
+      "keyword_rank_after_per_chunk_dedup": null,
+      "normalized_rrf_score": 0.7,
+      "logged_fused_score_4dp": 0.7,
+      "in_keyword_top50": false,
+      "in_original_top10": true
+    },
+    {
+      "rank": 5,
+      "chunk_id": "1c402c09-4127-4094-90f6-2f6572514b76",
+      "chunk_index": 13,
+      "vector_rank": 2,
+      "keyword_rank_after_per_chunk_dedup": null,
+      "normalized_rrf_score": 0.688709677,
+      "logged_fused_score_4dp": 0.6887,
+      "in_keyword_top50": false,
+      "in_original_top10": true
+    },
+    {
+      "rank": 6,
+      "chunk_id": "4802f7f7-90e1-45ef-8d15-62a1342a8d09",
+      "chunk_index": 10,
+      "vector_rank": 3,
+      "keyword_rank_after_per_chunk_dedup": null,
+      "normalized_rrf_score": 0.677777778,
+      "logged_fused_score_4dp": 0.6778,
+      "in_keyword_top50": false,
+      "in_original_top10": true
+    },
+    {
+      "rank": 7,
+      "chunk_id": "2a9c0103-3603-4e54-9678-6ca73daad4fb",
+      "chunk_index": 4,
+      "vector_rank": 4,
+      "keyword_rank_after_per_chunk_dedup": null,
+      "normalized_rrf_score": 0.6671875,
+      "logged_fused_score_4dp": 0.6672,
+      "in_keyword_top50": false,
+      "in_original_top10": true
+    },
+    {
+      "rank": 8,
+      "chunk_id": "f186a9c0-8de4-432b-b67a-f773bcfde2ee",
+      "chunk_index": 6,
+      "vector_rank": 5,
+      "keyword_rank_after_per_chunk_dedup": null,
+      "normalized_rrf_score": 0.656923077,
+      "logged_fused_score_4dp": 0.6569,
+      "in_keyword_top50": false,
+      "in_original_top10": true
+    },
+    {
+      "rank": 9,
+      "chunk_id": "090f6950-6cbc-447c-84de-128a4c967d73",
+      "chunk_index": 9,
+      "vector_rank": 7,
+      "keyword_rank_after_per_chunk_dedup": null,
+      "normalized_rrf_score": 0.637313433,
+      "logged_fused_score_4dp": null,
+      "in_keyword_top50": false,
+      "in_original_top10": true
+    },
+    {
+      "rank": 10,
+      "chunk_id": "0d021c65-e6b2-4729-a225-01da8ccd8bf6",
+      "chunk_index": 5,
+      "vector_rank": 8,
+      "keyword_rank_after_per_chunk_dedup": null,
+      "normalized_rrf_score": 0.627941176,
+      "logged_fused_score_4dp": null,
+      "in_keyword_top50": false,
+      "in_original_top10": true
+    }
+  ],
+  "rerank": {
+    "model_id": "",
+    "called": false,
+    "reason": "empty_model_id"
+  },
+  "query_expansion": {
+    "enabled": true,
+    "triggered": false,
+    "reason": "len(search_results)=10 is not < embedding_top_k=10"
+  },
+  "merge": {
+    "input_candidates": 10,
+    "all_same_parent": true,
+    "parent_chunk_id": "e4df0dca-da5b-4a14-9d25-c08869c678a4",
+    "parent_chars": 3777,
+    "merged_results": 1,
+    "anchor_chunk_id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+    "anchor_chunk_index": 1,
+    "anchor_content_chars": 3777,
+    "anchor_start_at": 360,
+    "anchor_end_at": 447,
+    "anchor_sub_chunk_id_count": 10,
+    "anchor_score": 0.8919749080683539,
+    "model_citation_sources": 14
+  },
+  "answer_generation": {
+    "model": "EB-DeepSeek-Flash",
+    "stream": true,
+    "max_tokens": 1024,
+    "temperature": 0.7,
+    "thinking": false,
+    "response_format_sent": false,
+    "usage": {
+      "prompt_tokens": 3725,
+      "completion_tokens": 503,
+      "total_tokens": 4228,
+      "cached_tokens": 256
+    },
+    "ttfb_ms": 3404,
+    "stream_natural_stop_elapsed_ms": 4600,
+    "system_prompt_chars": 5653,
+    "reconstructed_user_prompt_chars": 5855,
+    "reconstructed_user_prompt_bytes": 13825,
+    "captured_user_prefix_chars": 2473,
+    "captured_user_prefix_bytes": 5555
+  },
+  "citations": {
+    "assistant_content_chars": 1100,
+    "inline_public_tags": [
+      {
+        "doc": "中华人民共和国道路交通安全法.docx",
+        "chunk_id": "a1e3972b-d0e2-4b39-a2c2-c5771f5a818c",
+        "kb_id": "c8f5c37f-9b10-49a9-86d4-2e681c814172"
+      },
+      {
+        "doc": "中华人民共和国道路交通安全法.docx",
+        "chunk_id": "0b6bf393-f558-4d82-bed6-a3027ea14c8f",
+        "kb_id": "c8f5c37f-9b10-49a9-86d4-2e681c814172"
+      }
+    ],
+    "inline_cited_chunk_indices": [
+      0,
+      12
+    ],
+    "inline_cited_chunks_in_original_top10": [
+      false,
+      false
+    ],
+    "inline_cited_chunks_in_stored_ref_sub_chunk_id": [
+      false,
+      false
+    ],
+    "stored_reference": {
+      "count": 1,
+      "id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+      "chunk_index": 1,
+      "score": 0.8919749080683539,
+      "content_chars": 3777,
+      "start_at": 360,
+      "end_at": 447,
+      "sub_chunk_id_count": 10,
+      "sub_chunk_ids": [
+        "75e26cdd-d01d-4ad0-904b-e947ca104772",
+        "759ce6ee-e54d-4c93-a629-ed66d48c5051",
+        "2a9c0103-3603-4e54-9678-6ca73daad4fb",
+        "0d021c65-e6b2-4729-a225-01da8ccd8bf6",
+        "f186a9c0-8de4-432b-b67a-f773bcfde2ee",
+        "610c0e8e-5d9b-4d09-8349-69a17da41709",
+        "090f6950-6cbc-447c-84de-128a4c967d73",
+        "4802f7f7-90e1-45ef-8d15-62a1342a8d09",
+        "282a2e45-9967-4700-b9cf-b32fb908e905",
+        "1c402c09-4127-4094-90f6-2f6572514b76"
+      ],
+      "generated_questions_count_on_anchor": 3
+    }
+  }
+}

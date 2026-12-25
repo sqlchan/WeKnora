@@ -1,0 +1,64 @@
+{
+  "kb": {
+    "id": "c8f5c37f-9b10-49a9-86d4-2e681c814172",
+    "name": "交通",
+    "type": "document",
+    "chunking_config": {
+      "strategy": "auto",
+      "chunk_size": 512,
+      "separators": [
+        "\n\n",
+        "\n",
+        "。",
+        "！",
+        "？",
+        ";",
+        "；"
+      ],
+      "chunk_overlap": 80,
+      "child_chunk_size": 384,
+      "parent_chunk_size": 4096,
+      "enable_parent_child": true
+    },
+    "indexing_strategy": {
+      "wiki_enabled": false,
+      "graph_enabled": false,
+      "vector_enabled": true,
+      "keyword_enabled": true
+    },
+    "embedding_model_id": "2f16c2dc-3a8e-4668-866c-72fcb35739cf"
+  },
+  "models": [
+    {
+      "id": "7833eb7f-604e-45d1-86a5-327d6fd7778b",
+      "name": "EB-DeepSeek-Flash",
+      "type": "KnowledgeQA",
+      "source": "remote",
+      "status": "active",
+      "base_url": "http://lanz.hikvision.com/v3/openai/model",
+      "provider": "generic",
+      "is_default": false,
+      "embedding_parameters": {
+        "dimension": 0,
+        "truncate_prompt_tokens": 0,
+        "supports_dimension_override": false
+      }
+    },
+    {
+      "id": "2f16c2dc-3a8e-4668-866c-72fcb35739cf",
+      "name": "Qwen3-Embedding-0.6B",
+      "type": "Embedding",
+      "source": "remote",
+      "status": "active",
+      "base_url": "http://lanz.hikvision.com/v3/maas/openai/model",
+      "provider": "generic",
+      "is_default": false,
+      "embedding_parameters": {
+        "dimension": 1024,
+        "truncate_prompt_tokens": 0,
+        "supports_dimension_override": false
+      }
+    }
+  ],
+  "captured_at": "2026-12-25T03:40:35.865271+00:00"
+}

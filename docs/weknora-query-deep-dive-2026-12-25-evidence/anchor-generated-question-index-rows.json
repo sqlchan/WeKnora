@@ -1,0 +1,36 @@
+{
+  "evidence_kind": "DB_point_lookup_2026-12-25",
+  "chunk_id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+  "chunk_index": 1,
+  "original_chunk_chars": 87,
+  "original_index_row": {
+    "id": 9,
+    "chunk_id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+    "source_type": 0,
+    "content": "第三节　非机动车通行规定\n\n第四节　行人和乘车人通行规定\n\n第五节　高速公路的特别规定\n\n第五章　交通事故处理\n\n第六章　执法监督\n\n第七章　法律责任\n\n第八章　附　　则\n\n"
+  },
+  "generated_question_rows": [
+    {
+      "chunk_id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+      "source_type": 0,
+      "source_id": "75e26cdd-d01d-4ad0-904b-e947ca104772-q1797845209097272852",
+      "content": "中华人民共和国道路交通安全法.docx\n中华人民共和国道路交通安全法第五章交通事故处理主要规定了哪些内容？",
+      "question": "中华人民共和国道路交通安全法第五章交通事故处理主要规定了哪些内容？"
+    },
+    {
+      "chunk_id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+      "source_type": 0,
+      "source_id": "75e26cdd-d01d-4ad0-904b-e947ca104772-q1797845209097277536",
+      "content": "中华人民共和国道路交通安全法.docx\n中华人民共和国道路交通安全法第六章执法监督包括哪些监督机制？",
+      "question": "中华人民共和国道路交通安全法第六章执法监督包括哪些监督机制？"
+    },
+    {
+      "chunk_id": "75e26cdd-d01d-4ad0-904b-e947ca104772",
+      "source_type": 0,
+      "source_id": "75e26cdd-d01d-4ad0-904b-e947ca104772-q1797845209097278644",
+      "content": "中华人民共和国道路交通安全法.docx\n中华人民共和国道路交通安全法第八章附则对哪些事项作出了规定？",
+      "question": "中华人民共和国道路交通安全法第八章附则对哪些事项作出了规定？"
+    }
+  ],
+  "runtime_matched_content": "中华人民共和国道路交通安全法.docx\n中华人民共和国道路交通安全法第五章交通事故处理主要规定了哪些内容？"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "runtime log gives actual query values; DB snapshot 2026-12-25 confirms current config",
+  "agent_id": "builtin-quick-answer",
+  "agent_mode": "quick-answer",
+  "enable_rewrite": true,
+  "enable_query_expansion": true,
+  "embedding_top_k": 10,
+  "vector_threshold": 0.5,
+  "keyword_threshold": 0.3,
+  "rerank_threshold": 0.3,
+  "rerank_model_id": "",
+  "rerank_top_k": 10,
+  "tenant_retrieval_config": null,
+  "rrf_runtime": {
+    "k": 60,
+    "vector_weight": 0.7,
+    "keyword_weight": 0.3,
+    "source": "source defaults because tenant.retrieval_config is NULL"
+  },
+  "note": "sessions rows contain older/legacy keyword_threshold=0.5 and rerank_threshold=0.65; they are not the effective values for this request. Actual plan log is .3/.3.",
+  "language": "Chinese (Simplified)",
+  "citation_enabled": true
+}

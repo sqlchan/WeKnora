@@ -8,6 +8,11 @@ cli/acceptance/testdata/**/*.json text eol=lf
 docs/swagger.json text eol=lf linguist-generated=true
 docs/swagger.yaml text eol=lf linguist-generated=true
 
+# Keep the WeKnora deep-dive reports and checksum-bearing evidence
+# byte-identical on Windows checkouts (LF), so SHA256SUMS.txt stays verifiable.
+docs/weknora-*-2026-12*.md text eol=lf
+docs/weknora-*-evidence/** text eol=lf
+
 # Trellis: append-only developer journals should merge cleanly across
 # parallel sessions/worktrees — each session only appends a new block, so
 # there is nothing to actually conflict on.
